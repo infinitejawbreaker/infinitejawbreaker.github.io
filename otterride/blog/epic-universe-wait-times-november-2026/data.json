@@ -1,0 +1,5175 @@
+{
+  "park": "Epic Universe",
+  "parkSlug": "epic-universe-wait-times-november-2026",
+  "venueId": "uor.eu",
+  "month": "November 2026",
+  "window": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "days": 30
+  },
+  "sampleSize": 48704,
+  "parkMedian": 30,
+  "parkAvg": 39,
+  "summary": {
+    "median": 30,
+    "avg": 39,
+    "earlyMed": 10,
+    "middayMed": 35,
+    "after19Med": 25,
+    "peakMed": 40,
+    "peakHour": "12 PM",
+    "middayVsEvening": 1.4,
+    "worst": {
+      "wait": 210,
+      "ride": "Mine-Cart Madness\u2122",
+      "date": "2026-11-24",
+      "label": "Tue, Nov 24"
+    },
+    "busiestDay": {
+      "date": "2026-11-22",
+      "median": 50,
+      "label": "Sun, Nov 22"
+    },
+    "calmestDay": {
+      "date": "2026-11-18",
+      "median": 10,
+      "label": "Wed, Nov 18"
+    },
+    "bestDow": "Wed",
+    "bestDowMed": 15,
+    "worstDow": "Fri",
+    "worstDowMed": 35,
+    "weatherPct": 0.1,
+    "weatherDays": 1,
+    "weatherDayMed": 30,
+    "otherDayMed": 30
+  },
+  "epa": {
+    "label": "Early Park Admission",
+    "windows": [
+      {
+        "fromHour": 9,
+        "toHour": 10,
+        "fromLabel": "9 AM",
+        "toLabel": "10 AM",
+        "span": "Nov 1\u201318, 20\u201321, 27\u201330"
+      },
+      {
+        "fromHour": 8,
+        "toHour": 9,
+        "fromLabel": "8 AM",
+        "toLabel": "9 AM",
+        "span": "Nov 19 and 22\u201326"
+      }
+    ]
+  },
+  "byHour": [
+    {
+      "hour": 8,
+      "label": "8 AM",
+      "median": 10,
+      "avg": 26,
+      "n": 554
+    },
+    {
+      "hour": 9,
+      "label": "9 AM",
+      "median": 10,
+      "avg": 26,
+      "n": 3179
+    },
+    {
+      "hour": 10,
+      "label": "10 AM",
+      "median": 20,
+      "avg": 36,
+      "n": 4280
+    },
+    {
+      "hour": 11,
+      "label": "11 AM",
+      "median": 35,
+      "avg": 45,
+      "n": 4404
+    },
+    {
+      "hour": 12,
+      "label": "12 PM",
+      "median": 40,
+      "avg": 47,
+      "n": 4430
+    },
+    {
+      "hour": 13,
+      "label": "1 PM",
+      "median": 40,
+      "avg": 45,
+      "n": 4463
+    },
+    {
+      "hour": 14,
+      "label": "2 PM",
+      "median": 35,
+      "avg": 43,
+      "n": 4446
+    },
+    {
+      "hour": 15,
+      "label": "3 PM",
+      "median": 35,
+      "avg": 43,
+      "n": 4413
+    },
+    {
+      "hour": 16,
+      "label": "4 PM",
+      "median": 35,
+      "avg": 42,
+      "n": 4353
+    },
+    {
+      "hour": 17,
+      "label": "5 PM",
+      "median": 30,
+      "avg": 39,
+      "n": 4368
+    },
+    {
+      "hour": 18,
+      "label": "6 PM",
+      "median": 30,
+      "avg": 36,
+      "n": 4283
+    },
+    {
+      "hour": 19,
+      "label": "7 PM",
+      "median": 25,
+      "avg": 30,
+      "n": 3983
+    },
+    {
+      "hour": 20,
+      "label": "8 PM",
+      "median": 25,
+      "avg": 29,
+      "n": 1446
+    },
+    {
+      "hour": 21,
+      "label": "9 PM",
+      "median": 20,
+      "avg": 25,
+      "n": 203
+    }
+  ],
+  "byDay": [
+    {
+      "dow": "Mon",
+      "median": 30,
+      "avg": 37,
+      "n": 8219
+    },
+    {
+      "dow": "Tue",
+      "median": 30,
+      "avg": 41,
+      "n": 6478
+    },
+    {
+      "dow": "Wed",
+      "median": 15,
+      "avg": 28,
+      "n": 6482
+    },
+    {
+      "dow": "Thu",
+      "median": 30,
+      "avg": 42,
+      "n": 6514
+    },
+    {
+      "dow": "Fri",
+      "median": 35,
+      "avg": 44,
+      "n": 6386
+    },
+    {
+      "dow": "Sat",
+      "median": 35,
+      "avg": 42,
+      "n": 6533
+    },
+    {
+      "dow": "Sun",
+      "median": 35,
+      "avg": 41,
+      "n": 8092
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Mine-Cart Madness\u2122",
+      "slug": "mine-cart-madness",
+      "landId": "uor.eu.snw",
+      "land": "Super Nintendo World",
+      "epaEligible": true,
+      "segments": [
+        {
+          "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 9,
+                "toHour": 10,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 60,
+              "avg": 63,
+              "n": 190
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 80,
+              "avg": 87,
+              "n": 205
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 100,
+              "avg": 104,
+              "n": 218
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 112,
+              "avg": 111,
+              "n": 220
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 110,
+              "avg": 107,
+              "n": 230
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 90,
+              "avg": 97,
+              "n": 221
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 90,
+              "avg": 93,
+              "n": 209
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 100,
+              "avg": 97,
+              "n": 223
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 95,
+              "avg": 92,
+              "n": 212
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 75,
+              "avg": 83,
+              "n": 245
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 75,
+              "avg": 80,
+              "n": 249
+            }
+          ]
+        },
+        {
+          "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 8,
+                "toHour": 9,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 8,
+              "label": "8 AM",
+              "median": 60,
+              "avg": 69,
+              "n": 45
+            },
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 120,
+              "avg": 94,
+              "n": 62
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 135,
+              "avg": 117,
+              "n": 67
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 150,
+              "avg": 136,
+              "n": 66
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 135,
+              "avg": 119,
+              "n": 52
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 135,
+              "avg": 121,
+              "n": 67
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 140,
+              "avg": 115,
+              "n": 65
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 120,
+              "avg": 119,
+              "n": 70
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 130,
+              "avg": 117,
+              "n": 72
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 135,
+              "avg": 110,
+              "n": 72
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 120,
+              "avg": 111,
+              "n": 60
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 100,
+              "avg": 92,
+              "n": 48
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 90,
+              "avg": 85,
+              "n": 57
+            }
+          ]
+        }
+      ],
+      "median": 90,
+      "avg": 97,
+      "max": 210,
+      "p90": 150,
+      "n": 3265,
+      "bestHour": "9 AM",
+      "bestHourMed": 60,
+      "peakHour": "12 PM",
+      "peakMed": 115,
+      "bestDow": "Mon",
+      "bestDowMed": 75,
+      "byHour": [
+        {
+          "hour": 8,
+          "label": "8 AM",
+          "median": 60,
+          "avg": 69,
+          "n": 45
+        },
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 60,
+          "avg": 70,
+          "n": 252
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 85,
+          "avg": 94,
+          "n": 272
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 100,
+          "avg": 112,
+          "n": 284
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 115,
+          "avg": 113,
+          "n": 272
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 110,
+          "avg": 110,
+          "n": 297
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 92,
+          "avg": 101,
+          "n": 286
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 95,
+          "avg": 100,
+          "n": 279
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 105,
+          "avg": 102,
+          "n": 295
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 95,
+          "avg": 97,
+          "n": 284
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 90,
+          "avg": 89,
+          "n": 305
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 85,
+          "avg": 82,
+          "n": 297
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 90,
+          "avg": 90,
+          "n": 96
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 90,
+          "avg": 83,
+          "n": 13
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 75,
+          "avg": 91,
+          "n": 583
+        },
+        {
+          "dow": "Tue",
+          "median": 90,
+          "avg": 100,
+          "n": 392
+        },
+        {
+          "dow": "Wed",
+          "median": 75,
+          "avg": 81,
+          "n": 409
+        },
+        {
+          "dow": "Thu",
+          "median": 100,
+          "avg": 96,
+          "n": 503
+        },
+        {
+          "dow": "Fri",
+          "median": 105,
+          "avg": 107,
+          "n": 417
+        },
+        {
+          "dow": "Sat",
+          "median": 105,
+          "avg": 106,
+          "n": 433
+        },
+        {
+          "dow": "Sun",
+          "median": 95,
+          "avg": 99,
+          "n": 528
+        }
+      ]
+    },
+    {
+      "name": "Harry Potter and the Battle at the Ministry\u2122",
+      "slug": "harry-potter-and-the-battle-at-the-ministry",
+      "landId": "uor.eu.hpmom",
+      "land": "The Wizarding World of Harry Potter: Ministry of Magic",
+      "epaEligible": true,
+      "segments": [
+        {
+          "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 9,
+                "toHour": 10,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 60,
+              "avg": 57,
+              "n": 240
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 60,
+              "avg": 63,
+              "n": 251
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 60,
+              "avg": 57,
+              "n": 258
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 70,
+              "avg": 71,
+              "n": 248
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 70,
+              "avg": 73,
+              "n": 239
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 85,
+              "avg": 81,
+              "n": 230
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 80,
+              "avg": 82,
+              "n": 252
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 75,
+              "avg": 75,
+              "n": 245
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 70,
+              "avg": 71,
+              "n": 267
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 50,
+              "avg": 58,
+              "n": 272
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 30,
+              "avg": 35,
+              "n": 243
+            }
+          ]
+        },
+        {
+          "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 8,
+                "toHour": 9,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 8,
+              "label": "8 AM",
+              "median": 60,
+              "avg": 63,
+              "n": 55
+            },
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 90,
+              "avg": 81,
+              "n": 67
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 100,
+              "avg": 83,
+              "n": 59
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 100,
+              "avg": 91,
+              "n": 71
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 110,
+              "avg": 97,
+              "n": 71
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 110,
+              "avg": 101,
+              "n": 69
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 115,
+              "avg": 107,
+              "n": 70
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 128,
+              "avg": 110,
+              "n": 64
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 132,
+              "avg": 114,
+              "n": 58
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 95,
+              "avg": 83,
+              "n": 59
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 100,
+              "avg": 89,
+              "n": 56
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 90,
+              "avg": 88,
+              "n": 56
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 60,
+              "avg": 62,
+              "n": 60
+            },
+            {
+              "hour": 21,
+              "label": "9 PM",
+              "median": 35,
+              "avg": 47,
+              "n": 10
+            }
+          ]
+        }
+      ],
+      "median": 65,
+      "avg": 71,
+      "max": 195,
+      "p90": 120,
+      "n": 3596,
+      "bestHour": "7 PM",
+      "bestHourMed": 30,
+      "peakHour": "2 PM",
+      "peakMed": 90,
+      "bestDow": "Wed",
+      "bestDowMed": 45,
+      "byHour": [
+        {
+          "hour": 8,
+          "label": "8 AM",
+          "median": 60,
+          "avg": 63,
+          "n": 55
+        },
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 60,
+          "avg": 62,
+          "n": 307
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 60,
+          "avg": 67,
+          "n": 310
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 60,
+          "avg": 65,
+          "n": 329
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 75,
+          "avg": 76,
+          "n": 319
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 70,
+          "avg": 80,
+          "n": 308
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 90,
+          "avg": 87,
+          "n": 300
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 85,
+          "avg": 88,
+          "n": 316
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 80,
+          "avg": 82,
+          "n": 303
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 75,
+          "avg": 73,
+          "n": 326
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 60,
+          "avg": 63,
+          "n": 328
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 30,
+          "avg": 45,
+          "n": 299
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 50,
+          "avg": 57,
+          "n": 96
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 35,
+          "avg": 42,
+          "n": 15
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 60,
+          "avg": 63,
+          "n": 641
+        },
+        {
+          "dow": "Tue",
+          "median": 60,
+          "avg": 71,
+          "n": 508
+        },
+        {
+          "dow": "Wed",
+          "median": 45,
+          "avg": 48,
+          "n": 456
+        },
+        {
+          "dow": "Thu",
+          "median": 90,
+          "avg": 85,
+          "n": 493
+        },
+        {
+          "dow": "Fri",
+          "median": 80,
+          "avg": 83,
+          "n": 474
+        },
+        {
+          "dow": "Sat",
+          "median": 75,
+          "avg": 76,
+          "n": 398
+        },
+        {
+          "dow": "Sun",
+          "median": 70,
+          "avg": 73,
+          "n": 626
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart\u2122: Bowser's Challenge",
+      "slug": "mario-kart-bowser-s-challenge",
+      "landId": "uor.eu.snw",
+      "land": "Super Nintendo World",
+      "epaEligible": true,
+      "segments": [
+        {
+          "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 9,
+                "toHour": 10,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 20,
+              "avg": 25,
+              "n": 192
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 60,
+              "avg": 64,
+              "n": 251
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 85,
+              "avg": 87,
+              "n": 232
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 75,
+              "avg": 76,
+              "n": 258
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 60,
+              "avg": 64,
+              "n": 260
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 60,
+              "avg": 65,
+              "n": 278
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 65,
+              "avg": 66,
+              "n": 268
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 65,
+              "avg": 64,
+              "n": 257
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 60,
+              "avg": 58,
+              "n": 258
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 45,
+              "avg": 46,
+              "n": 264
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 30,
+              "avg": 31,
+              "n": 237
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 25,
+              "avg": 25,
+              "n": 43
+            }
+          ]
+        },
+        {
+          "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 8,
+                "toHour": 9,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 8,
+              "label": "8 AM",
+              "median": 15,
+              "avg": 32,
+              "n": 66
+            },
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 75,
+              "avg": 68,
+              "n": 72
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 115,
+              "avg": 106,
+              "n": 69
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 95,
+              "avg": 98,
+              "n": 67
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 90,
+              "avg": 85,
+              "n": 69
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 100,
+              "avg": 83,
+              "n": 52
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 85,
+              "avg": 72,
+              "n": 67
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 90,
+              "avg": 78,
+              "n": 72
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 92,
+              "avg": 74,
+              "n": 72
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 90,
+              "avg": 69,
+              "n": 72
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 82,
+              "avg": 72,
+              "n": 60
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 50,
+              "avg": 48,
+              "n": 52
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 30,
+              "avg": 28,
+              "n": 55
+            },
+            {
+              "hour": 21,
+              "label": "9 PM",
+              "median": 25,
+              "avg": 22,
+              "n": 10
+            }
+          ]
+        }
+      ],
+      "median": 60,
+      "avg": 62,
+      "max": 185,
+      "p90": 110,
+      "n": 3645,
+      "bestHour": "8 AM",
+      "bestHourMed": 15,
+      "peakHour": "11 AM",
+      "peakMed": 85,
+      "bestDow": "Wed",
+      "bestDowMed": 40,
+      "byHour": [
+        {
+          "hour": 8,
+          "label": "8 AM",
+          "median": 15,
+          "avg": 32,
+          "n": 66
+        },
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 25,
+          "avg": 37,
+          "n": 264
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 65,
+          "avg": 73,
+          "n": 320
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 85,
+          "avg": 89,
+          "n": 299
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 80,
+          "avg": 78,
+          "n": 327
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 60,
+          "avg": 67,
+          "n": 312
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 60,
+          "avg": 66,
+          "n": 345
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 65,
+          "avg": 68,
+          "n": 340
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 70,
+          "avg": 66,
+          "n": 329
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 65,
+          "avg": 61,
+          "n": 330
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 50,
+          "avg": 51,
+          "n": 324
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 35,
+          "avg": 34,
+          "n": 289
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 30,
+          "avg": 27,
+          "n": 98
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 25,
+          "avg": 23,
+          "n": 16
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 48,
+          "avg": 53,
+          "n": 646
+        },
+        {
+          "dow": "Tue",
+          "median": 50,
+          "avg": 63,
+          "n": 496
+        },
+        {
+          "dow": "Wed",
+          "median": 40,
+          "avg": 40,
+          "n": 489
+        },
+        {
+          "dow": "Thu",
+          "median": 60,
+          "avg": 67,
+          "n": 418
+        },
+        {
+          "dow": "Fri",
+          "median": 65,
+          "avg": 70,
+          "n": 472
+        },
+        {
+          "dow": "Sat",
+          "median": 75,
+          "avg": 71,
+          "n": 523
+        },
+        {
+          "dow": "Sun",
+          "median": 60,
+          "avg": 69,
+          "n": 601
+        }
+      ]
+    },
+    {
+      "name": "Meet Toothless and Friends",
+      "slug": "meet-toothless-and-friends",
+      "landId": "uor.eu.httyd",
+      "land": "How to Train Your Dragon: Isle of Berk",
+      "epaEligible": true,
+      "segments": [
+        {
+          "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 9,
+                "toHour": 10,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 45,
+              "avg": 44,
+              "n": 246
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 65,
+              "avg": 65,
+              "n": 280
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 70,
+              "avg": 71,
+              "n": 269
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 75,
+              "avg": 71,
+              "n": 288
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 70,
+              "avg": 67,
+              "n": 288
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 68,
+              "avg": 66,
+              "n": 276
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 60,
+              "avg": 61,
+              "n": 264
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 60,
+              "avg": 61,
+              "n": 272
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 60,
+              "avg": 60,
+              "n": 273
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 50,
+              "avg": 50,
+              "n": 264
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 35,
+              "avg": 40,
+              "n": 239
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 30,
+              "avg": 30,
+              "n": 45
+            }
+          ]
+        },
+        {
+          "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 8,
+                "toHour": 9,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 8,
+              "label": "8 AM",
+              "median": 45,
+              "avg": 45,
+              "n": 58
+            },
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 65,
+              "avg": 66,
+              "n": 72
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 90,
+              "avg": 81,
+              "n": 72
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 80,
+              "avg": 75,
+              "n": 72
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 80,
+              "avg": 72,
+              "n": 72
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 65,
+              "avg": 68,
+              "n": 72
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 80,
+              "avg": 71,
+              "n": 72
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 70,
+              "avg": 67,
+              "n": 72
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 60,
+              "avg": 59,
+              "n": 72
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 65,
+              "avg": 62,
+              "n": 72
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 60,
+              "avg": 56,
+              "n": 60
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 52,
+              "avg": 50,
+              "n": 60
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 28,
+              "avg": 33,
+              "n": 60
+            },
+            {
+              "hour": 21,
+              "label": "9 PM",
+              "median": 25,
+              "avg": 27,
+              "n": 10
+            }
+          ]
+        }
+      ],
+      "median": 60,
+      "avg": 60,
+      "max": 140,
+      "p90": 85,
+      "n": 3893,
+      "bestHour": "8 PM",
+      "bestHourMed": 30,
+      "peakHour": "11 AM",
+      "peakMed": 75,
+      "bestDow": "Wed",
+      "bestDowMed": 50,
+      "byHour": [
+        {
+          "hour": 8,
+          "label": "8 AM",
+          "median": 45,
+          "avg": 45,
+          "n": 58
+        },
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 45,
+          "avg": 49,
+          "n": 318
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 70,
+          "avg": 68,
+          "n": 352
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 75,
+          "avg": 71,
+          "n": 341
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 75,
+          "avg": 71,
+          "n": 360
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 70,
+          "avg": 67,
+          "n": 360
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 70,
+          "avg": 67,
+          "n": 348
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 60,
+          "avg": 63,
+          "n": 336
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 60,
+          "avg": 61,
+          "n": 344
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 60,
+          "avg": 60,
+          "n": 345
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 50,
+          "avg": 51,
+          "n": 324
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 45,
+          "avg": 42,
+          "n": 299
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 30,
+          "avg": 32,
+          "n": 105
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 25,
+          "avg": 27,
+          "n": 16
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 60,
+          "avg": 63,
+          "n": 678
+        },
+        {
+          "dow": "Tue",
+          "median": 75,
+          "avg": 68,
+          "n": 539
+        },
+        {
+          "dow": "Wed",
+          "median": 50,
+          "avg": 52,
+          "n": 542
+        },
+        {
+          "dow": "Thu",
+          "median": 65,
+          "avg": 63,
+          "n": 532
+        },
+        {
+          "dow": "Fri",
+          "median": 60,
+          "avg": 60,
+          "n": 496
+        },
+        {
+          "dow": "Sat",
+          "median": 60,
+          "avg": 58,
+          "n": 508
+        },
+        {
+          "dow": "Sun",
+          "median": 60,
+          "avg": 58,
+          "n": 598
+        }
+      ]
+    },
+    {
+      "name": "Curse of the Werewolf",
+      "slug": "curse-of-the-werewolf",
+      "landId": "uor.eu.darkuniverse",
+      "land": "Dark Universe",
+      "epaEligible": false,
+      "segments": [],
+      "median": 45,
+      "avg": 45,
+      "max": 115,
+      "p90": 75,
+      "n": 3740,
+      "bestHour": "9 AM",
+      "bestHourMed": 5,
+      "peakHour": "1 PM",
+      "peakMed": 60,
+      "bestDow": "Wed",
+      "bestDowMed": 25,
+      "byHour": [
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 5,
+          "avg": 13,
+          "n": 120
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 15,
+          "avg": 21,
+          "n": 357
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 35,
+          "avg": 38,
+          "n": 351
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 50,
+          "avg": 53,
+          "n": 359
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 60,
+          "avg": 58,
+          "n": 357
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 60,
+          "avg": 57,
+          "n": 352
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 60,
+          "avg": 57,
+          "n": 357
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 60,
+          "avg": 57,
+          "n": 352
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 50,
+          "avg": 51,
+          "n": 346
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 45,
+          "avg": 44,
+          "n": 347
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 30,
+          "avg": 31,
+          "n": 321
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 35,
+          "avg": 31,
+          "n": 104
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 25,
+          "avg": 23,
+          "n": 16
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 42,
+          "avg": 43,
+          "n": 624
+        },
+        {
+          "dow": "Tue",
+          "median": 45,
+          "avg": 47,
+          "n": 503
+        },
+        {
+          "dow": "Wed",
+          "median": 25,
+          "avg": 32,
+          "n": 496
+        },
+        {
+          "dow": "Thu",
+          "median": 50,
+          "avg": 45,
+          "n": 496
+        },
+        {
+          "dow": "Fri",
+          "median": 55,
+          "avg": 51,
+          "n": 486
+        },
+        {
+          "dow": "Sat",
+          "median": 50,
+          "avg": 49,
+          "n": 501
+        },
+        {
+          "dow": "Sun",
+          "median": 50,
+          "avg": 49,
+          "n": 634
+        }
+      ]
+    },
+    {
+      "name": "Yoshi's Adventure\u2122",
+      "slug": "yoshi-s-adventure",
+      "landId": "uor.eu.snw",
+      "land": "Super Nintendo World",
+      "epaEligible": true,
+      "segments": [
+        {
+          "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 9,
+                "toHour": 10,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 5,
+              "avg": 8,
+              "n": 272
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 30,
+              "avg": 29,
+              "n": 282
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 60,
+              "avg": 57,
+              "n": 288
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 60,
+              "avg": 59,
+              "n": 282
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 45,
+              "avg": 47,
+              "n": 288
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 40,
+              "avg": 39,
+              "n": 288
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 40,
+              "avg": 38,
+              "n": 288
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 35,
+              "avg": 33,
+              "n": 276
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 30,
+              "avg": 28,
+              "n": 272
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 20,
+              "avg": 23,
+              "n": 282
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 15,
+              "avg": 16,
+              "n": 262
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 20,
+              "avg": 19,
+              "n": 46
+            }
+          ]
+        },
+        {
+          "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 8,
+                "toHour": 9,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 8,
+              "label": "8 AM",
+              "median": 5,
+              "avg": 7,
+              "n": 70
+            },
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 30,
+              "avg": 31,
+              "n": 72
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 75,
+              "avg": 55,
+              "n": 72
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 90,
+              "avg": 72,
+              "n": 72
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 90,
+              "avg": 72,
+              "n": 72
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 80,
+              "avg": 68,
+              "n": 72
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 70,
+              "avg": 56,
+              "n": 72
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 55,
+              "avg": 42,
+              "n": 72
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 50,
+              "avg": 40,
+              "n": 72
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 45,
+              "avg": 38,
+              "n": 72
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 45,
+              "avg": 39,
+              "n": 60
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 40,
+              "avg": 36,
+              "n": 60
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 22,
+              "avg": 20,
+              "n": 60
+            },
+            {
+              "hour": 21,
+              "label": "9 PM",
+              "median": 10,
+              "avg": 14,
+              "n": 10
+            }
+          ]
+        }
+      ],
+      "median": 35,
+      "avg": 37,
+      "max": 150,
+      "p90": 70,
+      "n": 4026,
+      "bestHour": "9 AM",
+      "bestHourMed": 5,
+      "peakHour": "11 AM",
+      "peakMed": 60,
+      "bestDow": "Wed",
+      "bestDowMed": 15,
+      "byHour": [
+        {
+          "hour": 8,
+          "label": "8 AM",
+          "median": 5,
+          "avg": 7,
+          "n": 70
+        },
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 5,
+          "avg": 13,
+          "n": 344
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 30,
+          "avg": 34,
+          "n": 354
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 60,
+          "avg": 60,
+          "n": 360
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 60,
+          "avg": 62,
+          "n": 354
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 45,
+          "avg": 51,
+          "n": 360
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 40,
+          "avg": 42,
+          "n": 360
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 40,
+          "avg": 39,
+          "n": 360
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 35,
+          "avg": 34,
+          "n": 348
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 30,
+          "avg": 30,
+          "n": 344
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 25,
+          "avg": 26,
+          "n": 342
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 15,
+          "avg": 19,
+          "n": 322
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 20,
+          "avg": 19,
+          "n": 106
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 18,
+          "avg": 16,
+          "n": 16
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 35,
+          "avg": 35,
+          "n": 667
+        },
+        {
+          "dow": "Tue",
+          "median": 35,
+          "avg": 40,
+          "n": 542
+        },
+        {
+          "dow": "Wed",
+          "median": 15,
+          "avg": 22,
+          "n": 540
+        },
+        {
+          "dow": "Thu",
+          "median": 40,
+          "avg": 40,
+          "n": 537
+        },
+        {
+          "dow": "Fri",
+          "median": 40,
+          "avg": 41,
+          "n": 520
+        },
+        {
+          "dow": "Sat",
+          "median": 40,
+          "avg": 41,
+          "n": 534
+        },
+        {
+          "dow": "Sun",
+          "median": 40,
+          "avg": 38,
+          "n": 686
+        }
+      ]
+    },
+    {
+      "name": "Hiccup's Wing Gliders",
+      "slug": "hiccup-s-wing-gliders",
+      "landId": "uor.eu.httyd",
+      "land": "How to Train Your Dragon: Isle of Berk",
+      "epaEligible": true,
+      "segments": [
+        {
+          "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 9,
+                "toHour": 10,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 5,
+              "avg": 6,
+              "n": 263
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 20,
+              "avg": 23,
+              "n": 267
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 40,
+              "avg": 44,
+              "n": 285
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 50,
+              "avg": 49,
+              "n": 279
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 45,
+              "avg": 43,
+              "n": 282
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 40,
+              "avg": 37,
+              "n": 275
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 40,
+              "avg": 43,
+              "n": 281
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 35,
+              "avg": 38,
+              "n": 279
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 32,
+              "avg": 32,
+              "n": 258
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 20,
+              "avg": 27,
+              "n": 264
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 20,
+              "avg": 23,
+              "n": 261
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 20,
+              "avg": 21,
+              "n": 41
+            }
+          ]
+        },
+        {
+          "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 8,
+                "toHour": 9,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 25,
+              "avg": 25,
+              "n": 62
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 62,
+              "avg": 54,
+              "n": 56
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 70,
+              "avg": 61,
+              "n": 72
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 75,
+              "avg": 64,
+              "n": 68
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 70,
+              "avg": 63,
+              "n": 71
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 75,
+              "avg": 57,
+              "n": 71
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 70,
+              "avg": 56,
+              "n": 66
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 65,
+              "avg": 56,
+              "n": 69
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 58,
+              "avg": 48,
+              "n": 70
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 55,
+              "avg": 46,
+              "n": 58
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 30,
+              "avg": 30,
+              "n": 60
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 30,
+              "avg": 25,
+              "n": 59
+            },
+            {
+              "hour": 21,
+              "label": "9 PM",
+              "median": 15,
+              "avg": 19,
+              "n": 10
+            }
+          ]
+        }
+      ],
+      "median": 35,
+      "avg": 36,
+      "max": 125,
+      "p90": 70,
+      "n": 3851,
+      "bestHour": "9 AM",
+      "bestHourMed": 5,
+      "peakHour": "12 PM",
+      "peakMed": 50,
+      "bestDow": "Wed",
+      "bestDowMed": 15,
+      "byHour": [
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 5,
+          "avg": 10,
+          "n": 325
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 20,
+          "avg": 28,
+          "n": 323
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 45,
+          "avg": 48,
+          "n": 357
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 50,
+          "avg": 52,
+          "n": 347
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 45,
+          "avg": 47,
+          "n": 353
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 40,
+          "avg": 41,
+          "n": 346
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 40,
+          "avg": 45,
+          "n": 347
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 40,
+          "avg": 41,
+          "n": 348
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 35,
+          "avg": 36,
+          "n": 328
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 30,
+          "avg": 30,
+          "n": 322
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 25,
+          "avg": 24,
+          "n": 321
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 25,
+          "avg": 24,
+          "n": 100
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 15,
+          "avg": 18,
+          "n": 16
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 30,
+          "avg": 35,
+          "n": 633
+        },
+        {
+          "dow": "Tue",
+          "median": 30,
+          "avg": 37,
+          "n": 525
+        },
+        {
+          "dow": "Wed",
+          "median": 15,
+          "avg": 21,
+          "n": 499
+        },
+        {
+          "dow": "Thu",
+          "median": 45,
+          "avg": 44,
+          "n": 496
+        },
+        {
+          "dow": "Fri",
+          "median": 40,
+          "avg": 42,
+          "n": 527
+        },
+        {
+          "dow": "Sat",
+          "median": 40,
+          "avg": 39,
+          "n": 531
+        },
+        {
+          "dow": "Sun",
+          "median": 35,
+          "avg": 36,
+          "n": 640
+        }
+      ]
+    },
+    {
+      "name": "Dragon Racer's Rally",
+      "slug": "dragon-racer-s-rally",
+      "landId": "uor.eu.httyd",
+      "land": "How to Train Your Dragon: Isle of Berk",
+      "epaEligible": true,
+      "segments": [
+        {
+          "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 9,
+                "toHour": 10,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 5,
+              "avg": 8,
+              "n": 265
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 30,
+              "avg": 29,
+              "n": 288
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 40,
+              "avg": 37,
+              "n": 288
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 40,
+              "avg": 38,
+              "n": 288
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 35,
+              "avg": 34,
+              "n": 288
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 35,
+              "avg": 32,
+              "n": 288
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 35,
+              "avg": 33,
+              "n": 288
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 30,
+              "avg": 29,
+              "n": 282
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 25,
+              "avg": 27,
+              "n": 282
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 20,
+              "avg": 20,
+              "n": 288
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 10,
+              "avg": 15,
+              "n": 264
+            }
+          ]
+        },
+        {
+          "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 8,
+                "toHour": 9,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 8,
+              "label": "8 AM",
+              "median": 5,
+              "avg": 14,
+              "n": 68
+            },
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 32,
+              "avg": 30,
+              "n": 72
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 45,
+              "avg": 44,
+              "n": 72
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 50,
+              "avg": 44,
+              "n": 72
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 50,
+              "avg": 46,
+              "n": 72
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 50,
+              "avg": 42,
+              "n": 72
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 45,
+              "avg": 40,
+              "n": 72
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 52,
+              "avg": 43,
+              "n": 72
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 40,
+              "avg": 42,
+              "n": 72
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 40,
+              "avg": 34,
+              "n": 72
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 35,
+              "avg": 31,
+              "n": 60
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 25,
+              "avg": 25,
+              "n": 60
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 25,
+              "avg": 21,
+              "n": 60
+            },
+            {
+              "hour": 21,
+              "label": "9 PM",
+              "median": 10,
+              "avg": 14,
+              "n": 10
+            }
+          ]
+        }
+      ],
+      "median": 30,
+      "avg": 29,
+      "max": 85,
+      "p90": 50,
+      "n": 4046,
+      "bestHour": "9 AM",
+      "bestHourMed": 5,
+      "peakHour": "11 AM",
+      "peakMed": 40,
+      "bestDow": "Wed",
+      "bestDowMed": 20,
+      "byHour": [
+        {
+          "hour": 8,
+          "label": "8 AM",
+          "median": 5,
+          "avg": 14,
+          "n": 68
+        },
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 5,
+          "avg": 13,
+          "n": 337
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 35,
+          "avg": 32,
+          "n": 360
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 40,
+          "avg": 38,
+          "n": 360
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 40,
+          "avg": 39,
+          "n": 360
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 35,
+          "avg": 35,
+          "n": 360
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 35,
+          "avg": 34,
+          "n": 360
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 35,
+          "avg": 35,
+          "n": 360
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 30,
+          "avg": 32,
+          "n": 354
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 30,
+          "avg": 29,
+          "n": 354
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 25,
+          "avg": 22,
+          "n": 348
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 15,
+          "avg": 17,
+          "n": 324
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 20,
+          "avg": 19,
+          "n": 99
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 10,
+          "avg": 13,
+          "n": 16
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 30,
+          "avg": 30,
+          "n": 682
+        },
+        {
+          "dow": "Tue",
+          "median": 30,
+          "avg": 30,
+          "n": 539
+        },
+        {
+          "dow": "Wed",
+          "median": 20,
+          "avg": 21,
+          "n": 535
+        },
+        {
+          "dow": "Thu",
+          "median": 30,
+          "avg": 32,
+          "n": 540
+        },
+        {
+          "dow": "Fri",
+          "median": 35,
+          "avg": 33,
+          "n": 537
+        },
+        {
+          "dow": "Sat",
+          "median": 30,
+          "avg": 30,
+          "n": 533
+        },
+        {
+          "dow": "Sun",
+          "median": 30,
+          "avg": 30,
+          "n": 680
+        }
+      ]
+    },
+    {
+      "name": "Constellation Carousel",
+      "slug": "constellation-carousel",
+      "landId": "uor.eu.celestialpark",
+      "land": "Celestial Park",
+      "epaEligible": false,
+      "segments": [],
+      "median": 20,
+      "avg": 21,
+      "max": 70,
+      "p90": 40,
+      "n": 3794,
+      "bestHour": "10 AM",
+      "bestHourMed": 5,
+      "peakHour": "6 PM",
+      "peakMed": 35,
+      "bestDow": "Wed",
+      "bestDowMed": 15,
+      "byHour": [
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 5,
+          "avg": 5,
+          "n": 88
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 5,
+          "avg": 8,
+          "n": 334
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 5,
+          "avg": 11,
+          "n": 341
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 15,
+          "avg": 17,
+          "n": 360
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 20,
+          "avg": 19,
+          "n": 360
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 20,
+          "avg": 20,
+          "n": 359
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 20,
+          "avg": 21,
+          "n": 360
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 22,
+          "avg": 23,
+          "n": 360
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 25,
+          "avg": 26,
+          "n": 360
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 35,
+          "avg": 33,
+          "n": 345
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 35,
+          "avg": 34,
+          "n": 305
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 35,
+          "avg": 33,
+          "n": 173
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 35,
+          "avg": 38,
+          "n": 18
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 20,
+          "avg": 21,
+          "n": 649
+        },
+        {
+          "dow": "Tue",
+          "median": 25,
+          "avg": 23,
+          "n": 507
+        },
+        {
+          "dow": "Wed",
+          "median": 15,
+          "avg": 15,
+          "n": 517
+        },
+        {
+          "dow": "Thu",
+          "median": 25,
+          "avg": 22,
+          "n": 473
+        },
+        {
+          "dow": "Fri",
+          "median": 25,
+          "avg": 23,
+          "n": 507
+        },
+        {
+          "dow": "Sat",
+          "median": 25,
+          "avg": 24,
+          "n": 523
+        },
+        {
+          "dow": "Sun",
+          "median": 25,
+          "avg": 23,
+          "n": 618
+        }
+      ]
+    },
+    {
+      "name": "Stardust Racers",
+      "slug": "stardust-racers",
+      "landId": "uor.eu.celestialpark",
+      "land": "Celestial Park",
+      "epaEligible": true,
+      "segments": [
+        {
+          "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 9,
+                "toHour": 10,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 10,
+              "avg": 9,
+              "n": 242
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 15,
+              "avg": 16,
+              "n": 266
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 15,
+              "avg": 26,
+              "n": 269
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 15,
+              "avg": 23,
+              "n": 273
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 15,
+              "avg": 21,
+              "n": 279
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 15,
+              "avg": 20,
+              "n": 271
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 15,
+              "avg": 19,
+              "n": 252
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 15,
+              "avg": 20,
+              "n": 258
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 15,
+              "avg": 23,
+              "n": 270
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 25,
+              "avg": 26,
+              "n": 277
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 25,
+              "avg": 32,
+              "n": 253
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 25,
+              "avg": 27,
+              "n": 117
+            }
+          ]
+        },
+        {
+          "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 8,
+                "toHour": 9,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 8,
+              "label": "8 AM",
+              "median": 10,
+              "avg": 10,
+              "n": 57
+            },
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 25,
+              "avg": 22,
+              "n": 67
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 35,
+              "avg": 31,
+              "n": 72
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 40,
+              "avg": 37,
+              "n": 72
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 35,
+              "avg": 36,
+              "n": 70
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 35,
+              "avg": 32,
+              "n": 72
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 25,
+              "avg": 26,
+              "n": 70
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 28,
+              "avg": 29,
+              "n": 72
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 30,
+              "avg": 30,
+              "n": 68
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 25,
+              "avg": 28,
+              "n": 72
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 42,
+              "avg": 35,
+              "n": 60
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 35,
+              "avg": 33,
+              "n": 59
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 25,
+              "avg": 23,
+              "n": 60
+            },
+            {
+              "hour": 21,
+              "label": "9 PM",
+              "median": 22,
+              "avg": 20,
+              "n": 10
+            }
+          ]
+        }
+      ],
+      "median": 15,
+      "avg": 23,
+      "max": 110,
+      "p90": 45,
+      "n": 3934,
+      "bestHour": "9 AM",
+      "bestHourMed": 10,
+      "peakHour": "7 PM",
+      "peakMed": 30,
+      "bestDow": "Wed",
+      "bestDowMed": 10,
+      "byHour": [
+        {
+          "hour": 8,
+          "label": "8 AM",
+          "median": 10,
+          "avg": 10,
+          "n": 57
+        },
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 10,
+          "avg": 12,
+          "n": 309
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 15,
+          "avg": 19,
+          "n": 338
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 25,
+          "avg": 28,
+          "n": 341
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 20,
+          "avg": 26,
+          "n": 343
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 20,
+          "avg": 24,
+          "n": 351
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 15,
+          "avg": 22,
+          "n": 341
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 15,
+          "avg": 21,
+          "n": 324
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 15,
+          "avg": 22,
+          "n": 326
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 15,
+          "avg": 24,
+          "n": 342
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 25,
+          "avg": 28,
+          "n": 337
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 30,
+          "avg": 33,
+          "n": 312
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 25,
+          "avg": 25,
+          "n": 177
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 25,
+          "avg": 23,
+          "n": 15
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 15,
+          "avg": 19,
+          "n": 706
+        },
+        {
+          "dow": "Tue",
+          "median": 15,
+          "avg": 23,
+          "n": 545
+        },
+        {
+          "dow": "Wed",
+          "median": 10,
+          "avg": 15,
+          "n": 524
+        },
+        {
+          "dow": "Thu",
+          "median": 20,
+          "avg": 22,
+          "n": 504
+        },
+        {
+          "dow": "Fri",
+          "median": 30,
+          "avg": 35,
+          "n": 445
+        },
+        {
+          "dow": "Sat",
+          "median": 20,
+          "avg": 28,
+          "n": 529
+        },
+        {
+          "dow": "Sun",
+          "median": 20,
+          "avg": 25,
+          "n": 681
+        }
+      ]
+    },
+    {
+      "name": "Monsters Unchained: The Frankenstein Experiment",
+      "slug": "monsters-unchained-the-frankenstein-experiment",
+      "landId": "uor.eu.darkuniverse",
+      "land": "Dark Universe",
+      "epaEligible": false,
+      "segments": [],
+      "median": 15,
+      "avg": 19,
+      "max": 60,
+      "p90": 35,
+      "n": 3468,
+      "bestHour": "10 AM",
+      "bestHourMed": 10,
+      "peakHour": "12 PM",
+      "peakMed": 25,
+      "bestDow": "Wed",
+      "bestDowMed": 10,
+      "byHour": [
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 10,
+          "avg": 13,
+          "n": 76
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 10,
+          "avg": 16,
+          "n": 302
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 15,
+          "avg": 22,
+          "n": 349
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 25,
+          "avg": 24,
+          "n": 338
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 20,
+          "avg": 22,
+          "n": 350
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 15,
+          "avg": 21,
+          "n": 360
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 15,
+          "avg": 19,
+          "n": 341
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 15,
+          "avg": 17,
+          "n": 308
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 15,
+          "avg": 15,
+          "n": 328
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 10,
+          "avg": 17,
+          "n": 309
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 10,
+          "avg": 14,
+          "n": 293
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 10,
+          "avg": 12,
+          "n": 103
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 10,
+          "avg": 10,
+          "n": 16
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 15,
+          "avg": 18,
+          "n": 580
+        },
+        {
+          "dow": "Tue",
+          "median": 15,
+          "avg": 18,
+          "n": 480
+        },
+        {
+          "dow": "Wed",
+          "median": 10,
+          "avg": 16,
+          "n": 446
+        },
+        {
+          "dow": "Thu",
+          "median": 10,
+          "avg": 18,
+          "n": 495
+        },
+        {
+          "dow": "Fri",
+          "median": 15,
+          "avg": 19,
+          "n": 481
+        },
+        {
+          "dow": "Sat",
+          "median": 15,
+          "avg": 20,
+          "n": 483
+        },
+        {
+          "dow": "Sun",
+          "median": 20,
+          "avg": 23,
+          "n": 503
+        }
+      ]
+    },
+    {
+      "name": "Bowser Jr. Challenge",
+      "slug": "bowser-jr-challenge",
+      "landId": "uor.eu.snw",
+      "land": "Super Nintendo World",
+      "epaEligible": true,
+      "segments": [
+        {
+          "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 9,
+                "toHour": 10,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 5,
+              "avg": 5,
+              "n": 287
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 5,
+              "avg": 6,
+              "n": 288
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 5,
+              "avg": 6,
+              "n": 288
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 5,
+              "avg": 7,
+              "n": 288
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 5,
+              "avg": 8,
+              "n": 288
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 5,
+              "avg": 8,
+              "n": 288
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 5,
+              "avg": 7,
+              "n": 288
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 5,
+              "avg": 7,
+              "n": 288
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 5,
+              "avg": 9,
+              "n": 288
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 10,
+              "avg": 9,
+              "n": 280
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 5,
+              "avg": 8,
+              "n": 257
+            }
+          ]
+        },
+        {
+          "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+          "epa": {
+            "windows": [
+              {
+                "fromHour": 8,
+                "toHour": 9,
+                "span": ""
+              }
+            ]
+          },
+          "byHour": [
+            {
+              "hour": 8,
+              "label": "8 AM",
+              "median": 5,
+              "avg": 5,
+              "n": 72
+            },
+            {
+              "hour": 9,
+              "label": "9 AM",
+              "median": 5,
+              "avg": 6,
+              "n": 72
+            },
+            {
+              "hour": 10,
+              "label": "10 AM",
+              "median": 5,
+              "avg": 7,
+              "n": 72
+            },
+            {
+              "hour": 11,
+              "label": "11 AM",
+              "median": 5,
+              "avg": 7,
+              "n": 72
+            },
+            {
+              "hour": 12,
+              "label": "12 PM",
+              "median": 8,
+              "avg": 8,
+              "n": 72
+            },
+            {
+              "hour": 13,
+              "label": "1 PM",
+              "median": 8,
+              "avg": 11,
+              "n": 72
+            },
+            {
+              "hour": 14,
+              "label": "2 PM",
+              "median": 5,
+              "avg": 11,
+              "n": 71
+            },
+            {
+              "hour": 15,
+              "label": "3 PM",
+              "median": 10,
+              "avg": 11,
+              "n": 72
+            },
+            {
+              "hour": 16,
+              "label": "4 PM",
+              "median": 10,
+              "avg": 12,
+              "n": 72
+            },
+            {
+              "hour": 17,
+              "label": "5 PM",
+              "median": 10,
+              "avg": 11,
+              "n": 72
+            },
+            {
+              "hour": 18,
+              "label": "6 PM",
+              "median": 10,
+              "avg": 11,
+              "n": 60
+            },
+            {
+              "hour": 19,
+              "label": "7 PM",
+              "median": 10,
+              "avg": 10,
+              "n": 60
+            },
+            {
+              "hour": 20,
+              "label": "8 PM",
+              "median": 10,
+              "avg": 8,
+              "n": 60
+            },
+            {
+              "hour": 21,
+              "label": "9 PM",
+              "median": 10,
+              "avg": 8,
+              "n": 10
+            }
+          ]
+        }
+      ],
+      "median": 5,
+      "avg": 8,
+      "max": 30,
+      "p90": 15,
+      "n": 4067,
+      "bestHour": "9 AM",
+      "bestHourMed": 5,
+      "peakHour": "5 PM",
+      "peakMed": 10,
+      "bestDow": "Mon",
+      "bestDowMed": 5,
+      "byHour": [
+        {
+          "hour": 8,
+          "label": "8 AM",
+          "median": 5,
+          "avg": 5,
+          "n": 72
+        },
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 5,
+          "avg": 5,
+          "n": 359
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 5,
+          "avg": 6,
+          "n": 360
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 5,
+          "avg": 6,
+          "n": 360
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 5,
+          "avg": 7,
+          "n": 360
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 5,
+          "avg": 9,
+          "n": 360
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 5,
+          "avg": 8,
+          "n": 359
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 5,
+          "avg": 8,
+          "n": 360
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 5,
+          "avg": 8,
+          "n": 360
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 10,
+          "avg": 9,
+          "n": 360
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 10,
+          "avg": 9,
+          "n": 340
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 5,
+          "avg": 9,
+          "n": 317
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 5,
+          "avg": 7,
+          "n": 98
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 5,
+          "avg": 7,
+          "n": 16
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 5,
+          "avg": 7,
+          "n": 684
+        },
+        {
+          "dow": "Tue",
+          "median": 5,
+          "avg": 8,
+          "n": 540
+        },
+        {
+          "dow": "Wed",
+          "median": 5,
+          "avg": 6,
+          "n": 540
+        },
+        {
+          "dow": "Thu",
+          "median": 5,
+          "avg": 7,
+          "n": 540
+        },
+        {
+          "dow": "Fri",
+          "median": 5,
+          "avg": 9,
+          "n": 541
+        },
+        {
+          "dow": "Sat",
+          "median": 5,
+          "avg": 7,
+          "n": 543
+        },
+        {
+          "dow": "Sun",
+          "median": 5,
+          "avg": 9,
+          "n": 679
+        }
+      ]
+    },
+    {
+      "name": "Fyre Drill",
+      "slug": "fyre-drill",
+      "landId": "uor.eu.httyd",
+      "land": "How to Train Your Dragon: Isle of Berk",
+      "epaEligible": false,
+      "segments": [],
+      "median": 5,
+      "avg": 9,
+      "max": 90,
+      "p90": 20,
+      "n": 3379,
+      "bestHour": "10 AM",
+      "bestHourMed": 5,
+      "peakHour": "10 AM",
+      "peakMed": 5,
+      "bestDow": "Mon",
+      "bestDowMed": 5,
+      "byHour": [
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 5,
+          "avg": 5,
+          "n": 80
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 5,
+          "avg": 6,
+          "n": 298
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 5,
+          "avg": 11,
+          "n": 332
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 5,
+          "avg": 16,
+          "n": 331
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 5,
+          "avg": 13,
+          "n": 335
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 5,
+          "avg": 11,
+          "n": 330
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 5,
+          "avg": 12,
+          "n": 333
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 5,
+          "avg": 9,
+          "n": 326
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 5,
+          "avg": 6,
+          "n": 321
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 5,
+          "avg": 5,
+          "n": 312
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 5,
+          "avg": 5,
+          "n": 284
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 5,
+          "avg": 5,
+          "n": 91
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 5,
+          "avg": 5,
+          "n": 14
+        }
+      ],
+      "byDay": [
+        {
+          "dow": "Mon",
+          "median": 5,
+          "avg": 5,
+          "n": 446
+        },
+        {
+          "dow": "Tue",
+          "median": 5,
+          "avg": 10,
+          "n": 362
+        },
+        {
+          "dow": "Wed",
+          "median": 5,
+          "avg": 10,
+          "n": 489
+        },
+        {
+          "dow": "Thu",
+          "median": 5,
+          "avg": 11,
+          "n": 487
+        },
+        {
+          "dow": "Fri",
+          "median": 5,
+          "avg": 10,
+          "n": 483
+        },
+        {
+          "dow": "Sat",
+          "median": 5,
+          "avg": 9,
+          "n": 494
+        },
+        {
+          "dow": "Sun",
+          "median": 5,
+          "avg": 10,
+          "n": 618
+        }
+      ]
+    }
+  ],
+  "lands": [
+    {
+      "landId": "uor.eu.snw",
+      "land": "Super Nintendo World",
+      "rides": [
+        {
+          "name": "Bowser Jr. Challenge",
+          "slug": "bowser-jr-challenge",
+          "median": 5,
+          "max": 30,
+          "bestHour": "9 AM",
+          "bestDow": "Mon"
+        },
+        {
+          "name": "Mario Kart\u2122: Bowser's Challenge",
+          "slug": "mario-kart-bowser-s-challenge",
+          "median": 60,
+          "max": 185,
+          "bestHour": "8 AM",
+          "bestDow": "Wed"
+        },
+        {
+          "name": "Mine-Cart Madness\u2122",
+          "slug": "mine-cart-madness",
+          "median": 90,
+          "max": 210,
+          "bestHour": "9 AM",
+          "bestDow": "Mon"
+        },
+        {
+          "name": "Yoshi's Adventure\u2122",
+          "slug": "yoshi-s-adventure",
+          "median": 35,
+          "max": 150,
+          "bestHour": "9 AM",
+          "bestDow": "Wed"
+        }
+      ]
+    },
+    {
+      "landId": "uor.eu.hpmom",
+      "land": "The Wizarding World of Harry Potter: Ministry of Magic",
+      "rides": [
+        {
+          "name": "Harry Potter and the Battle at the Ministry\u2122",
+          "slug": "harry-potter-and-the-battle-at-the-ministry",
+          "median": 65,
+          "max": 195,
+          "bestHour": "7 PM",
+          "bestDow": "Wed"
+        }
+      ]
+    },
+    {
+      "landId": "uor.eu.httyd",
+      "land": "How to Train Your Dragon: Isle of Berk",
+      "rides": [
+        {
+          "name": "Dragon Racer's Rally",
+          "slug": "dragon-racer-s-rally",
+          "median": 30,
+          "max": 85,
+          "bestHour": "9 AM",
+          "bestDow": "Wed"
+        },
+        {
+          "name": "Fyre Drill",
+          "slug": "fyre-drill",
+          "median": 5,
+          "max": 90,
+          "bestHour": "10 AM",
+          "bestDow": "Mon"
+        },
+        {
+          "name": "Hiccup's Wing Gliders",
+          "slug": "hiccup-s-wing-gliders",
+          "median": 35,
+          "max": 125,
+          "bestHour": "9 AM",
+          "bestDow": "Wed"
+        },
+        {
+          "name": "Meet Toothless and Friends",
+          "slug": "meet-toothless-and-friends",
+          "median": 60,
+          "max": 140,
+          "bestHour": "8 PM",
+          "bestDow": "Wed"
+        }
+      ]
+    },
+    {
+      "landId": "uor.eu.darkuniverse",
+      "land": "Dark Universe",
+      "rides": [
+        {
+          "name": "Curse of the Werewolf",
+          "slug": "curse-of-the-werewolf",
+          "median": 45,
+          "max": 115,
+          "bestHour": "9 AM",
+          "bestDow": "Wed"
+        },
+        {
+          "name": "Monsters Unchained: The Frankenstein Experiment",
+          "slug": "monsters-unchained-the-frankenstein-experiment",
+          "median": 15,
+          "max": 60,
+          "bestHour": "10 AM",
+          "bestDow": "Wed"
+        }
+      ]
+    },
+    {
+      "landId": "uor.eu.celestialpark",
+      "land": "Celestial Park",
+      "rides": [
+        {
+          "name": "Constellation Carousel",
+          "slug": "constellation-carousel",
+          "median": 20,
+          "max": 70,
+          "bestHour": "10 AM",
+          "bestDow": "Wed"
+        },
+        {
+          "name": "Stardust Racers",
+          "slug": "stardust-racers",
+          "median": 15,
+          "max": 110,
+          "bestHour": "9 AM",
+          "bestDow": "Wed"
+        }
+      ]
+    }
+  ],
+  "reliability": [
+    {
+      "name": "Mine-Cart Madness\u2122",
+      "openPct": 77,
+      "delayedPct": 19
+    },
+    {
+      "name": "Harry Potter and the Battle at the Ministry\u2122",
+      "openPct": 85,
+      "delayedPct": 10
+    },
+    {
+      "name": "Fyre Drill",
+      "openPct": 85,
+      "delayedPct": 3
+    },
+    {
+      "name": "Mario Kart\u2122: Bowser's Challenge",
+      "openPct": 86,
+      "delayedPct": 10
+    },
+    {
+      "name": "Monsters Unchained: The Frankenstein Experiment",
+      "openPct": 89,
+      "delayedPct": 7
+    },
+    {
+      "name": "Hiccup's Wing Gliders",
+      "openPct": 91,
+      "delayedPct": 5
+    },
+    {
+      "name": "Stardust Racers",
+      "openPct": 92,
+      "delayedPct": 6
+    },
+    {
+      "name": "Meet Toothless and Friends",
+      "openPct": 92,
+      "delayedPct": 4
+    },
+    {
+      "name": "Curse of the Werewolf",
+      "openPct": 94,
+      "delayedPct": 1
+    },
+    {
+      "name": "Yoshi's Adventure\u2122",
+      "openPct": 95,
+      "delayedPct": 1
+    },
+    {
+      "name": "Dragon Racer's Rally",
+      "openPct": 96,
+      "delayedPct": 0
+    },
+    {
+      "name": "Bowser Jr. Challenge",
+      "openPct": 96,
+      "delayedPct": 0
+    },
+    {
+      "name": "Constellation Carousel",
+      "openPct": 97,
+      "delayedPct": 2
+    }
+  ],
+  "uptime": [
+    {
+      "name": "Bowser Jr. Challenge",
+      "slug": "bowser-jr-challenge",
+      "land": "Super Nintendo World",
+      "uptimePct": 99,
+      "weatherPct": 0.0,
+      "otherPct": 0.4,
+      "n": 4083
+    },
+    {
+      "name": "Curse of the Werewolf",
+      "slug": "curse-of-the-werewolf",
+      "land": "Dark Universe",
+      "uptimePct": 99,
+      "weatherPct": 0.2,
+      "otherPct": 1.2,
+      "n": 3731
+    },
+    {
+      "name": "Dragon Racer's Rally",
+      "slug": "dragon-racer-s-rally",
+      "land": "How to Train Your Dragon: Isle of Berk",
+      "uptimePct": 99,
+      "weatherPct": 0.3,
+      "otherPct": 0.0,
+      "n": 4058
+    },
+    {
+      "name": "Yoshi's Adventure\u2122",
+      "slug": "yoshi-s-adventure",
+      "land": "Super Nintendo World",
+      "uptimePct": 99,
+      "weatherPct": 0.2,
+      "otherPct": 1.2,
+      "n": 4084
+    },
+    {
+      "name": "Constellation Carousel",
+      "slug": "constellation-carousel",
+      "land": "Celestial Park",
+      "uptimePct": 98,
+      "weatherPct": 0.0,
+      "otherPct": 2.2,
+      "n": 3848
+    },
+    {
+      "name": "Fyre Drill",
+      "slug": "fyre-drill",
+      "land": "How to Train Your Dragon: Isle of Berk",
+      "uptimePct": 97,
+      "weatherPct": 0.2,
+      "otherPct": 3.1,
+      "n": 3485
+    },
+    {
+      "name": "Hiccup's Wing Gliders",
+      "slug": "hiccup-s-wing-gliders",
+      "land": "How to Train Your Dragon: Isle of Berk",
+      "uptimePct": 95,
+      "weatherPct": 0.3,
+      "otherPct": 5.1,
+      "n": 4072
+    },
+    {
+      "name": "Stardust Racers",
+      "slug": "stardust-racers",
+      "land": "Celestial Park",
+      "uptimePct": 94,
+      "weatherPct": 0.2,
+      "otherPct": 5.8,
+      "n": 4186
+    },
+    {
+      "name": "Monsters Unchained: The Frankenstein Experiment",
+      "slug": "monsters-unchained-the-frankenstein-experiment",
+      "land": "Dark Universe",
+      "uptimePct": 93,
+      "weatherPct": 0.0,
+      "otherPct": 6.8,
+      "n": 3708
+    },
+    {
+      "name": "Mario Kart\u2122: Bowser's Challenge",
+      "slug": "mario-kart-bowser-s-challenge",
+      "land": "Super Nintendo World",
+      "uptimePct": 89,
+      "weatherPct": 0.0,
+      "otherPct": 10.8,
+      "n": 4092
+    },
+    {
+      "name": "Harry Potter and the Battle at the Ministry\u2122",
+      "slug": "harry-potter-and-the-battle-at-the-ministry",
+      "land": "The Wizarding World of Harry Potter: Ministry of Magic",
+      "uptimePct": 88,
+      "weatherPct": 0.0,
+      "otherPct": 11.5,
+      "n": 4064
+    },
+    {
+      "name": "Mine-Cart Madness\u2122",
+      "slug": "mine-cart-madness",
+      "land": "Super Nintendo World",
+      "uptimePct": 80,
+      "weatherPct": 0.2,
+      "otherPct": 19.8,
+      "n": 4082
+    }
+  ],
+  "closures": [
+    {
+      "name": "Harry Potter and the Battle at the Ministry\u2122",
+      "slug": "harry-potter-and-the-battle-at-the-ministry",
+      "totalClosures": 95,
+      "daysWithClosures": 29,
+      "avgDurationMin": 25,
+      "avgWaitWhenDown": 78
+    },
+    {
+      "name": "Mine-Cart Madness\u2122",
+      "slug": "mine-cart-madness",
+      "totalClosures": 80,
+      "daysWithClosures": 28,
+      "avgDurationMin": 51,
+      "avgWaitWhenDown": 95
+    },
+    {
+      "name": "Mario Kart\u2122: Bowser's Challenge",
+      "slug": "mario-kart-bowser-s-challenge",
+      "totalClosures": 59,
+      "daysWithClosures": 26,
+      "avgDurationMin": 37,
+      "avgWaitWhenDown": 48
+    },
+    {
+      "name": "Stardust Racers",
+      "slug": "stardust-racers",
+      "totalClosures": 57,
+      "daysWithClosures": 25,
+      "avgDurationMin": 22,
+      "avgWaitWhenDown": 32
+    },
+    {
+      "name": "Hiccup's Wing Gliders",
+      "slug": "hiccup-s-wing-gliders",
+      "totalClosures": 56,
+      "daysWithClosures": 28,
+      "avgDurationMin": 20,
+      "avgWaitWhenDown": 34
+    },
+    {
+      "name": "Monsters Unchained: The Frankenstein Experiment",
+      "slug": "monsters-unchained-the-frankenstein-experiment",
+      "totalClosures": 30,
+      "daysWithClosures": 19,
+      "avgDurationMin": 42,
+      "avgWaitWhenDown": 21
+    },
+    {
+      "name": "Curse of the Werewolf",
+      "slug": "curse-of-the-werewolf",
+      "totalClosures": 21,
+      "daysWithClosures": 16,
+      "avgDurationMin": 13,
+      "avgWaitWhenDown": 40
+    },
+    {
+      "name": "Fyre Drill",
+      "slug": "fyre-drill",
+      "totalClosures": 19,
+      "daysWithClosures": 15,
+      "avgDurationMin": 30,
+      "avgWaitWhenDown": 16
+    },
+    {
+      "name": "Constellation Carousel",
+      "slug": "constellation-carousel",
+      "totalClosures": 16,
+      "daysWithClosures": 11,
+      "avgDurationMin": 27,
+      "avgWaitWhenDown": 21
+    },
+    {
+      "name": "Yoshi's Adventure\u2122",
+      "slug": "yoshi-s-adventure",
+      "totalClosures": 12,
+      "daysWithClosures": 8,
+      "avgDurationMin": 26,
+      "avgWaitWhenDown": 31
+    },
+    {
+      "name": "Bowser Jr. Challenge",
+      "slug": "bowser-jr-challenge",
+      "totalClosures": 4,
+      "daysWithClosures": 4,
+      "avgDurationMin": 20,
+      "avgWaitWhenDown": 10
+    },
+    {
+      "name": "Dragon Racer's Rally",
+      "slug": "dragon-racer-s-rally",
+      "totalClosures": 1,
+      "daysWithClosures": 1,
+      "avgDurationMin": 60,
+      "avgWaitWhenDown": 30
+    }
+  ],
+  "epaDelays": [
+    {
+      "name": "Bowser Jr. Challenge",
+      "slug": "bowser-jr-challenge",
+      "delayPct": 0,
+      "delayMornings": 0,
+      "epaMornings": 30,
+      "delayEvents": 0,
+      "delayAvgMin": null,
+      "delayMedMin": null
+    },
+    {
+      "name": "Dragon Racer's Rally",
+      "slug": "dragon-racer-s-rally",
+      "delayPct": 0,
+      "delayMornings": 0,
+      "epaMornings": 30,
+      "delayEvents": 0,
+      "delayAvgMin": null,
+      "delayMedMin": null
+    },
+    {
+      "name": "Yoshi's Adventure\u2122",
+      "slug": "yoshi-s-adventure",
+      "delayPct": 10,
+      "delayMornings": 3,
+      "epaMornings": 30,
+      "delayEvents": 3,
+      "delayAvgMin": 23,
+      "delayMedMin": 15
+    },
+    {
+      "name": "Stardust Racers",
+      "slug": "stardust-racers",
+      "delayPct": 23,
+      "delayMornings": 7,
+      "epaMornings": 30,
+      "delayEvents": 7,
+      "delayAvgMin": 24,
+      "delayMedMin": 10
+    },
+    {
+      "name": "Hiccup's Wing Gliders",
+      "slug": "hiccup-s-wing-gliders",
+      "delayPct": 30,
+      "delayMornings": 9,
+      "epaMornings": 30,
+      "delayEvents": 9,
+      "delayAvgMin": 16,
+      "delayMedMin": 15
+    },
+    {
+      "name": "Harry Potter and the Battle at the Ministry\u2122",
+      "slug": "harry-potter-and-the-battle-at-the-ministry",
+      "delayPct": 37,
+      "delayMornings": 11,
+      "epaMornings": 30,
+      "delayEvents": 14,
+      "delayAvgMin": 22,
+      "delayMedMin": 15
+    },
+    {
+      "name": "Mario Kart\u2122: Bowser's Challenge",
+      "slug": "mario-kart-bowser-s-challenge",
+      "delayPct": 43,
+      "delayMornings": 13,
+      "epaMornings": 30,
+      "delayEvents": 17,
+      "delayAvgMin": 48,
+      "delayMedMin": 20
+    },
+    {
+      "name": "Mine-Cart Madness\u2122",
+      "slug": "mine-cart-madness",
+      "delayPct": 43,
+      "delayMornings": 13,
+      "epaMornings": 30,
+      "delayEvents": 16,
+      "delayAvgMin": 68,
+      "delayMedMin": 25
+    }
+  ],
+  "segments": [
+    {
+      "label": "Nov 1\u201318, 20\u201321, 27\u201330 \u00b7 EPA 9 AM",
+      "days": 24,
+      "epa": {
+        "label": "Early Park Admission",
+        "windows": [
+          {
+            "fromHour": 9,
+            "toHour": 10,
+            "span": ""
+          }
+        ]
+      },
+      "byHour": [
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 10,
+          "avg": 22,
+          "n": 2282
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 20,
+          "avg": 32,
+          "n": 3387
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 35,
+          "avg": 42,
+          "n": 3480
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 40,
+          "avg": 46,
+          "n": 3524
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 35,
+          "avg": 43,
+          "n": 3556
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 35,
+          "avg": 41,
+          "n": 3529
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 35,
+          "avg": 41,
+          "n": 3496
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 30,
+          "avg": 40,
+          "n": 3447
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 25,
+          "avg": 37,
+          "n": 3463
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 25,
+          "avg": 33,
+          "n": 3518
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 20,
+          "avg": 28,
+          "n": 3233
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 25,
+          "avg": 28,
+          "n": 687
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 20,
+          "avg": 25,
+          "n": 78
+        }
+      ]
+    },
+    {
+      "label": "Nov 19 and 22\u201326 \u00b7 EPA 8 AM",
+      "days": 6,
+      "epa": {
+        "label": "Early Park Admission",
+        "windows": [
+          {
+            "fromHour": 8,
+            "toHour": 9,
+            "span": ""
+          }
+        ]
+      },
+      "byHour": [
+        {
+          "hour": 8,
+          "label": "8 AM",
+          "median": 10,
+          "avg": 26,
+          "n": 554
+        },
+        {
+          "hour": 9,
+          "label": "9 AM",
+          "median": 15,
+          "avg": 35,
+          "n": 897
+        },
+        {
+          "hour": 10,
+          "label": "10 AM",
+          "median": 40,
+          "avg": 50,
+          "n": 893
+        },
+        {
+          "hour": 11,
+          "label": "11 AM",
+          "median": 50,
+          "avg": 55,
+          "n": 924
+        },
+        {
+          "hour": 12,
+          "label": "12 PM",
+          "median": 45,
+          "avg": 54,
+          "n": 906
+        },
+        {
+          "hour": 13,
+          "label": "1 PM",
+          "median": 40,
+          "avg": 53,
+          "n": 907
+        },
+        {
+          "hour": 14,
+          "label": "2 PM",
+          "median": 45,
+          "avg": 52,
+          "n": 917
+        },
+        {
+          "hour": 15,
+          "label": "3 PM",
+          "median": 45,
+          "avg": 51,
+          "n": 917
+        },
+        {
+          "hour": 16,
+          "label": "4 PM",
+          "median": 40,
+          "avg": 50,
+          "n": 906
+        },
+        {
+          "hour": 17,
+          "label": "5 PM",
+          "median": 40,
+          "avg": 46,
+          "n": 905
+        },
+        {
+          "hour": 18,
+          "label": "6 PM",
+          "median": 45,
+          "avg": 47,
+          "n": 765
+        },
+        {
+          "hour": 19,
+          "label": "7 PM",
+          "median": 35,
+          "avg": 38,
+          "n": 750
+        },
+        {
+          "hour": 20,
+          "label": "8 PM",
+          "median": 25,
+          "avg": 30,
+          "n": 759
+        },
+        {
+          "hour": 21,
+          "label": "9 PM",
+          "median": 20,
+          "avg": 24,
+          "n": 125
+        }
+      ]
+    }
+  ],
+  "thanksgivingWeek": {
+    "weekMedian": 40.0,
+    "restMedian": 30.0,
+    "days": [
+      {
+        "day": 23,
+        "median": 50.0,
+        "sameWeekdayMedian": 25,
+        "comparisonDays": [
+          2,
+          9,
+          16,
+          30
+        ],
+        "weatherDelayReadings": 0,
+        "weatherDelayRides": 0,
+        "daysHigher": 0,
+        "daysTied": 4,
+        "ridesPostingWaits": 13
+      },
+      {
+        "day": 24,
+        "median": 50.0,
+        "sameWeekdayMedian": 25.0,
+        "comparisonDays": [
+          3,
+          10,
+          17
+        ],
+        "weatherDelayReadings": 0,
+        "weatherDelayRides": 0,
+        "daysHigher": 0,
+        "daysTied": 4,
+        "ridesPostingWaits": 13
+      },
+      {
+        "day": 25,
+        "median": 10.0,
+        "sameWeekdayMedian": 20.0,
+        "comparisonDays": [
+          4,
+          11,
+          18
+        ],
+        "weatherDelayReadings": 0,
+        "weatherDelayRides": 0,
+        "daysHigher": 27,
+        "daysTied": 3,
+        "ridesPostingWaits": 13
+      },
+      {
+        "day": 26,
+        "median": 45,
+        "sameWeekdayMedian": 25,
+        "comparisonDays": [
+          5,
+          12,
+          19
+        ],
+        "weatherDelayReadings": 0,
+        "weatherDelayRides": 0,
+        "daysHigher": 4,
+        "daysTied": 2,
+        "ridesPostingWaits": 13
+      },
+      {
+        "day": 27,
+        "median": 50.0,
+        "sameWeekdayMedian": 35.0,
+        "comparisonDays": [
+          6,
+          13,
+          20
+        ],
+        "weatherDelayReadings": 0,
+        "weatherDelayRides": 0,
+        "daysHigher": 0,
+        "daysTied": 4,
+        "ridesPostingWaits": 13
+      },
+      {
+        "day": 28,
+        "median": 35.0,
+        "sameWeekdayMedian": 35,
+        "comparisonDays": [
+          7,
+          14,
+          21
+        ],
+        "weatherDelayReadings": 0,
+        "weatherDelayRides": 0,
+        "daysHigher": 11,
+        "daysTied": 3,
+        "ridesPostingWaits": 13
+      },
+      {
+        "day": 29,
+        "median": 30,
+        "sameWeekdayMedian": 35,
+        "comparisonDays": [
+          1,
+          8,
+          15,
+          22
+        ],
+        "weatherDelayReadings": 0,
+        "weatherDelayRides": 0,
+        "daysHigher": 14,
+        "daysTied": 7,
+        "ridesPostingWaits": 13
+      }
+    ],
+    "thanksgivingHourly": [
+      {
+        "hour": 8,
+        "median": 5,
+        "otherThursdaysMedian": 5,
+        "n": 89
+      },
+      {
+        "hour": 9,
+        "median": 25.0,
+        "otherThursdaysMedian": 10,
+        "n": 146
+      },
+      {
+        "hour": 10,
+        "median": 60.0,
+        "otherThursdaysMedian": 15,
+        "n": 142
+      },
+      {
+        "hour": 11,
+        "median": 55.0,
+        "otherThursdaysMedian": 30.0,
+        "n": 156
+      },
+      {
+        "hour": 12,
+        "median": 60.0,
+        "otherThursdaysMedian": 35,
+        "n": 156
+      },
+      {
+        "hour": 13,
+        "median": 60.0,
+        "otherThursdaysMedian": 35.0,
+        "n": 144
+      },
+      {
+        "hour": 14,
+        "median": 60,
+        "otherThursdaysMedian": 35.0,
+        "n": 145
+      },
+      {
+        "hour": 15,
+        "median": 55.0,
+        "otherThursdaysMedian": 30.0,
+        "n": 154
+      },
+      {
+        "hour": 16,
+        "median": 55,
+        "otherThursdaysMedian": 25.0,
+        "n": 155
+      },
+      {
+        "hour": 17,
+        "median": 42.5,
+        "otherThursdaysMedian": 25,
+        "n": 152
+      },
+      {
+        "hour": 18,
+        "median": 45,
+        "otherThursdaysMedian": 40.0,
+        "n": 155
+      },
+      {
+        "hour": 19,
+        "median": 30.0,
+        "otherThursdaysMedian": 30,
+        "n": 150
+      },
+      {
+        "hour": 20,
+        "median": 25,
+        "otherThursdaysMedian": 20,
+        "n": 155
+      }
+    ],
+    "thanksgivingRides": [
+      {
+        "name": "Bowser Jr. Challenge",
+        "median": 5.0,
+        "otherThursdaysMedian": 5.0,
+        "delayReadings": 0,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Constellation Carousel",
+        "median": 30,
+        "otherThursdaysMedian": 20.0,
+        "delayReadings": 0,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Curse of the Werewolf",
+        "median": 60,
+        "otherThursdaysMedian": 40,
+        "delayReadings": 4,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Dragon Racer's Rally",
+        "median": 45.0,
+        "otherThursdaysMedian": 25.0,
+        "delayReadings": 0,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Fyre Drill",
+        "median": 5,
+        "otherThursdaysMedian": 5.0,
+        "delayReadings": 0,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Harry Potter and the Battle at the Ministry\u2122",
+        "median": 120.0,
+        "otherThursdaysMedian": 80,
+        "delayReadings": 9,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Hiccup's Wing Gliders",
+        "median": 60,
+        "otherThursdaysMedian": 40,
+        "delayReadings": 25,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Mario Kart\u2122: Bowser's Challenge",
+        "median": 90,
+        "otherThursdaysMedian": 50,
+        "delayReadings": 16,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Meet Toothless and Friends",
+        "median": 65,
+        "otherThursdaysMedian": 65,
+        "delayReadings": 2,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Mine-Cart Madness\u2122",
+        "median": 135.0,
+        "otherThursdaysMedian": 85,
+        "delayReadings": 22,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Monsters Unchained: The Frankenstein Experiment",
+        "median": 25.0,
+        "otherThursdaysMedian": 10,
+        "delayReadings": 2,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Stardust Racers",
+        "median": 25,
+        "otherThursdaysMedian": 15,
+        "delayReadings": 3,
+        "weatherReadings": 0
+      },
+      {
+        "name": "Yoshi's Adventure\u2122",
+        "median": 60.0,
+        "otherThursdaysMedian": 30,
+        "delayReadings": 0,
+        "weatherReadings": 0
+      }
+    ],
+    "from": "2026-11-23",
+    "to": "2026-11-29",
+    "comparison": "Pool the eligible standby readings on matching weekdays outside November 23\u201329.",
+    "commonHours": {
+      "fromHour": 10,
+      "toHourExclusive": 18,
+      "thanksgivingMedian": 55.0,
+      "otherThursdaysMedian": 30
+    },
+    "publicHoursExclusions": [
+      "11:19-24",
+      "12:20-24",
+      "13:20-24",
+      "14:0-1",
+      "17:19-24",
+      "19:18-24",
+      "20:20-24",
+      "21:0-1"
+    ]
+  }
+}
