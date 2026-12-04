@@ -147,3 +147,49 @@ footer {
   font-size: 0.8rem;
   color: #555;
 }
+
+.misc {
+  width: min(100%, 66rem);
+  margin: 0 auto;
+  padding-top: clamp(3rem, 9vh, 7rem);
+  justify-content: flex-start;
+  align-items: stretch;
+}
+.misc h1 {
+  font: 400 clamp(3rem, 6vw, 4.75rem)/1.1 "IM Fell English", Georgia, serif;
+  margin-bottom: 2.5rem;
+}
+.catalog { width: 100%; border-collapse: collapse; text-align: left; }
+.catalog thead th {
+  padding: 0 1.25rem 0.75rem 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #aaa;
+}
+.catalog tbody { border-block: 1px solid #3a3a3a; }
+.catalog tbody td, .catalog tbody th { padding: 1.4rem 1.25rem 1.4rem 0; vertical-align: top; }
+.catalog .catalog-icon { width: 4.75rem; padding-right: 1rem; }
+.catalog-icon img { display: block; }
+.catalog-app { width: 40%; font-weight: 400; }
+.catalog-name { display: block; font-size: 1.9rem; line-height: 1.1; }
+.catalog-description { display: block; max-width: 32ch; margin-top: 0.45rem; color: #bebebe; font-size: 1.1rem; line-height: 1.4; }
+.catalog-build { width: 26%; }
+.copy-prompt { font: inherit; font-size: 1.05rem; color: #eee; padding: 0.4rem 0.85rem; border: 1px solid #666; border-radius: 6px; background: #191919; cursor: pointer; }
+.copy-prompt:hover, .copy-prompt:focus-visible { border-color: #87dffa; }
+.prompt-details { margin-top: 0.45rem; color: #bbb; }
+.prompt-details summary { cursor: pointer; width: fit-content; }
+.prompt-details p { margin-top: 0.65rem; font-size: 1rem; line-height: 1.45; }
+.copy-status { color: #87dffa; }
+.copy-status:not(:empty) { display: block; margin-top: 0.45rem; }
+.catalog-download a { display: inline-block; color: #87dffa; font-size: 1.15rem; text-underline-offset: 0.19em; }
+.catalog-download small { display: block; margin-top: 0.25rem; color: #bbb; font-size: 0.95rem; }
+@media (max-width: 700px) {
+  .misc { padding-inline: 1.25rem; }
+  .misc h1 { margin-bottom: 1.5rem; }
+  .catalog thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .catalog, .catalog tbody { display: block; }
+  .catalog tbody tr { display: grid; grid-template-columns: 58px 1fr; gap: 1.2rem 0.75rem; padding-block: 1.25rem; }
+  .catalog tbody td, .catalog tbody th { padding: 0; width: auto; }
+  .catalog-build, .catalog-download { grid-column: 2; }
+}

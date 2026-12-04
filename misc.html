@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Misc - Infinite Jawbreaker LLC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
+  <link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="misc.html" class="active" aria-current="page">Misc</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main class="misc">
+    <h1>Misc</h1>
+    <table class="catalog" aria-label="Misc downloads">
+      <thead>
+        <tr>
+          <th colspan="2" scope="colgroup">App</th>
+          <th scope="col">Build it yourself</th>
+          <th scope="col">Download</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="catalog-icon"><img src="terminaltint/icon.png" alt="" width="58" height="58"></td>
+          <th scope="row" class="catalog-app">
+            <span class="catalog-name">Terminal Tint</span>
+            <span class="catalog-description">Give each Terminal project a color. Press ⌘N to open its next window one shade over.</span>
+          </th>
+          <td class="catalog-build">
+            <button type="button" class="copy-prompt" hidden>Copy build prompt</button>
+            <details class="prompt-details">
+              <summary>Read prompt</summary>
+              <p id="build-prompt">Build a macOS 14+ menu-bar app called Terminal Tint in Swift. Give Apple Terminal seven color families with three shades each. Let me assign a shade to the front Terminal window or launch a new window in that shade. When I press ⌘N in Terminal, advance one shade from the window I opened it from, wrapping from 3 to 1. If I return to an older window and press ⌘N again, follow that window’s color. Keep running commands intact. Use a monochrome chevron and ink drop for the menu-bar icon. Build the app and test the window behavior.</p>
+            </details>
+            <span class="copy-status" role="status"></span>
+          </td>
+          <td class="catalog-download">
+            <a href="terminaltint/terminaltint-0.1.0-macOS.zip" download>Download for macOS <span aria-hidden="true">↓</span></a>
+            <small>v0.1.0 · macOS 14+</small>
+            <small>Updated <time datetime="2026-12-04">Dec 4, 2026</time></small>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+  <footer>&copy; 2026 Infinite Jawbreaker LLC</footer>
+  <script>
+    const copyButton = document.querySelector('.copy-prompt');
+    const promptText = document.getElementById('build-prompt');
+    const status = document.querySelector('.copy-status');
+    if (navigator.clipboard) {
+      copyButton.hidden = false;
+      copyButton.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(promptText.textContent);
+          status.textContent = 'Copied!';
+        } catch {
+          promptText.closest('details').open = true;
+          const range = document.createRange();
+          range.selectNodeContents(promptText);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          status.textContent = 'Prompt selected. Use Copy to save it.';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
