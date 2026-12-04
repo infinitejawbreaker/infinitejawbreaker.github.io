@@ -10,7 +10,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <nav>
@@ -21,7 +21,7 @@
 
   <main class="misc">
     <h1>Misc</h1>
-    <table class="catalog" aria-label="Misc downloads">
+    <table id="catalog" class="catalog" aria-label="Misc downloads">
       <thead>
         <tr>
           <th colspan="2" scope="colgroup">App</th>
@@ -38,10 +38,7 @@
           </th>
           <td class="catalog-build">
             <button type="button" class="copy-prompt" hidden>Copy build prompt</button>
-            <details class="prompt-details">
-              <summary>Read prompt</summary>
-              <p id="build-prompt">Build a macOS 14+ menu-bar app called Terminal Tint in Swift. Give Apple Terminal seven color families with three shades each. Let me assign a shade to the front Terminal window or launch a new window in that shade. When I press ⌘N in Terminal, advance one shade from the window I opened it from, wrapping from 3 to 1. If I return to an older window and press ⌘N again, follow that window’s color. Keep running commands intact. Use a monochrome chevron and ink drop for the menu-bar icon. Build the app and test the window behavior.</p>
-            </details>
+            <a class="read-prompt" href="#prompt-reader">Read prompt</a>
             <span class="copy-status" role="status"></span>
           </td>
           <td class="catalog-download">
@@ -52,6 +49,52 @@
         </tr>
       </tbody>
     </table>
+    <section class="prompt-reader" id="prompt-reader" aria-labelledby="prompt-title" tabindex="-1">
+      <h2 id="prompt-title">Terminal Tint build prompt</h2>
+      <pre id="build-prompt">Build Terminal Tint from scratch on a Mac with Xcode installed. Deliver a working macOS 14+ menu-bar app in Swift that colors windows in Apple’s built-in Terminal. Create the Xcode project, source, artwork, profiles, tests, and README in this directory. Make routine implementation decisions yourself, run the build and tests, and fix failures before handing it back.
+
+How windows inherit color
+Think of each Terminal window as a branch. If I assign Blue 1 to window A and press ⌘N in A, its child B gets Blue 2. If I return to A and open another child, it also gets Blue 2. Opening from B gives Blue 3, and opening from Blue 3 wraps to Blue 1. If I reassign B to Teal 1, its next child gets Teal 2. A and its other children keep their colors. The palette’s selection is independent of this rule.
+
+Let Apple Terminal handle ⌘N and its normal shell and working-directory behavior. Observe Terminal’s windows using Apple Events targeted to com.apple.Terminal. Read and set the tab’s Terminal settings profile directly. Recoloring must work while a shell command or editor is running, without sending any text or keystrokes to it. Include the Apple Events automation entitlement and a clear NSAppleEventsUsageDescription.
+
+Serialize the window observations, assignments, and explicit opens. Wait quietly when Terminal is closed. Track window IDs per Terminal process. On app startup, take a baseline of already-open windows and leave them alone. Poll front-to-back window IDs about every 250 ms while Terminal is active and every second in the background. For a new window:
+1. Read its first tab’s inherited profile. If it names a known shade, apply the next shade in that family to that first tab.
+2. If the profile is ordinary (for example, Basic) and exactly one new window appeared at the front, remember the ID of the already-handled window directly behind it. Use the selected tab of that source window to determine the next shade.
+3. If neither identifies a shade, start at Blue 1. Multiple simultaneous new windows may each inherit a known profile, but their ordering alone cannot identify a parent.
+Track pending work until assignment succeeds. Remember the inferred source across retries, discard closed IDs, and reset history when Terminal relaunches. New tabs in an existing window keep Terminal’s normal behavior. Handle a temporarily missing tab and a denied Automation request without crashing or repeatedly prompting. Show where to enable permission and retry with backoff.
+
+The 21 profiles
+Name them “Terminal Tint &lt;Family&gt; &lt;1–3&gt;”. Use these sRGB background hex values in shade order:
+Red     270E11  452024  643339
+Pink    2D1325  4A253F  6A395A
+Green   0A2211  193B22  295535
+Blue    061832  142E53  234677
+Teal    042325  0F3C3E  1D565A
+Purple  1E132D  36264C  513C6E
+Orange  2B180D  482C1C  67432C
+Generate 21 importable .terminal property lists from this same palette. Set type to “Window Settings” and ProfileCurrentVersion to 2.07. Use archived sRGB NSColor values, F1F1ED for text and cursor, and FFFFFF for bold text. Bundle them in the app. Reuse installed named profiles and create missing profiles on demand. Let the user export all 21 to a new “Terminal Tint Profiles” folder. Preserve any existing export if a file copy fails or the destination already exists.
+
+What I see and do
+Use SwiftUI MenuBarExtra with a window-style popover and LSUIElement enabled. Draw a compact monochrome “&gt;” followed by a solid ink drop as a template menu-bar image. For the Finder app icon, center the same warm-white mark on a charcoal rounded square with a thin warm-gray border. Start the palette at Blue 1. Show watcher status, a family picker, three visibly marked shade segments, and a small terminal preview in the exact chosen color. Changing family selects shade 1. Put two actions beneath the preview, substituting the selected shade for X:
+• “Assign X to front Terminal window” applies to the front window’s currently selected tab.
+• “Launch new X Terminal window” opens exactly X, including when Terminal is closed. Register explicit opens so the watcher cannot advance them a second time.
+Include Quit and a setup gear. In setup, explain Automation permission and Terminal → Settings → General → New windows open with → Same Profile. Include Export profiles and Copy shell function.
+
+Keyboard and shell controls
+Use RegisterEventHotKey for Control–Command–C and Control–Command–S only while Apple Terminal is frontmost. C cycles through the families in the order above and preserves the shade number. S cycles 1 → 2 → 3 → 1 in the current family. On an ordinary profile, either starts at Blue 1. Target the selected tab, verify it is still the intended tab before applying, and update the palette. Show a shortcut conflict in the popover and keep the buttons usable.
+
+Have the bundled executable also accept CLI arguments. The setup window copies a zsh function named terminaltint that forwards quoted arguments to the actual executable path, including paths with spaces. Implement these commands:
+• terminaltint set teal — apply Teal 1 to the calling shell’s TTY, even if another window is frontmost.
+• terminaltint current — print the shade of the calling Terminal session.
+• terminaltint next — open the next shade from that session.
+• terminaltint next blue 2 — explicitly open Blue 3 without querying a terminal.
+For current and implicit next, query the background using OSC 11. Accept rgb replies with 1–4 hex digits per channel and BEL or ST termination. Normalize to 8-bit RGB with a tolerance of ±1 per channel. Bound reads and restore terminal settings on failure or interruption. Give actionable errors for missing replies, unknown colors, invalid arguments, and session-dependent commands run outside a local Apple Terminal TTY. Route CLI opens through the running watcher when present so they keep their requested shade.
+
+Prove the build
+Create a shared terminaltint scheme, a universal “Terminal Tint.app” for Intel and Apple Silicon, and a repeatable local test command. Build Release with xcodebuild and ad-hoc signing so someone can run it without a paid signing identity. Use a fake Terminal transport to test startup baselining, the A/B branching example above, wraparound, Basic-profile fallback from a selected tab, multiple new windows, retries after denial, reused IDs on relaunch, and explicit launch without double advancement. Test all 21 bundled backgrounds, export collisions, shortcut cycling, and the CLI with pseudo-terminal replies and a timeout. Include a manual check with sleep 30 running in the tab being recolored. Finish with the built app’s path, the exact build and test commands, their results, and any checks that still require a person at a Mac.</pre>
+      <a href="#catalog">Back to catalog ↑</a>
+    </section>
   </main>
   <footer>&copy; 2026 Infinite Jawbreaker LLC</footer>
   <script>
@@ -65,7 +108,7 @@
           await navigator.clipboard.writeText(promptText.textContent);
           status.textContent = 'Copied!';
         } catch {
-          promptText.closest('details').open = true;
+          location.hash = 'prompt-reader';
           const range = document.createRange();
           range.selectNodeContents(promptText);
           const selection = window.getSelection();

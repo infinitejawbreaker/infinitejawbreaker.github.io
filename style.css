@@ -177,9 +177,12 @@ footer {
 .catalog-build { width: 26%; }
 .copy-prompt { font: inherit; font-size: 1.05rem; color: #eee; padding: 0.4rem 0.85rem; border: 1px solid #666; border-radius: 6px; background: #191919; cursor: pointer; }
 .copy-prompt:hover, .copy-prompt:focus-visible { border-color: #87dffa; }
-.prompt-details { margin-top: 0.45rem; color: #bbb; }
-.prompt-details summary { cursor: pointer; width: fit-content; }
-.prompt-details p { margin-top: 0.65rem; font-size: 1rem; line-height: 1.45; }
+.read-prompt { display: block; width: fit-content; margin-top: 0.45rem; color: #bbb; text-underline-offset: 0.19em; }
+.prompt-reader { display: none; width: 100%; max-width: 72ch; margin: 2.5rem auto 0; scroll-margin-top: 1.5rem; }
+.prompt-reader:target { display: block; }
+.prompt-reader h2 { font-size: 1.8rem; font-weight: 600; }
+.prompt-reader pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 1.15rem; line-height: 1.5; margin: 1rem 0; }
+.prompt-reader a { color: #87dffa; text-underline-offset: 0.19em; }
 .copy-status { color: #87dffa; }
 .copy-status:not(:empty) { display: block; margin-top: 0.45rem; }
 .catalog-download a { display: inline-block; color: #87dffa; font-size: 1.15rem; text-underline-offset: 0.19em; }
