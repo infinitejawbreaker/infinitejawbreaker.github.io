@@ -10,7 +10,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <nav>
@@ -50,7 +50,12 @@
       </tbody>
     </table>
     <section class="prompt-reader" id="prompt-reader" aria-labelledby="prompt-title" tabindex="-1">
-      <h2 id="prompt-title">Terminal Tint build prompt</h2>
+      <header class="reader-bar">
+        <img src="terminaltint/icon.png" alt="" width="32" height="32">
+        <h2 id="prompt-title" tabindex="-1">Terminal Tint build prompt</h2>
+        <a class="reader-close" href="#catalog" aria-label="Close build prompt">×</a>
+      </header>
+      <div class="reader-body" tabindex="0" role="region" aria-label="Build instructions">
       <pre id="build-prompt">Build Terminal Tint in Swift, a menu-bar-only utility for macOS 14 and later. It gives Apple Terminal windows project colors. Control–Command–S (⌃⌘S) changes the shade of the current tab. Control–Command–C (⌃⌘C) changes its color family. Command–N (⌘N) in Terminal opens a related window. Deliver an Xcode project that implements and tests all three interactions on a Mac with Xcode installed. Work from this brief in an empty directory. Create the files, build the app, run the checks, fix failures, and report what you verified.
 
 <strong>Launch and lifetime</strong>
@@ -120,30 +125,113 @@ Have the test command inspect the built bundle as well as checking the model. Ru
 5. Files and shell: decode the 21 bundled profiles and compare their names and background RGB values with the table. Test export to a new folder and collision with an existing export. Use a pseudo-terminal for OSC replies, both terminators, malformed and unknown colors, timeout, and terminal-mode restoration. Verify set targets the calling TTY and explicit next blue 2 works without querying a TTY.
 
 Finish with the path to the runnable .app, the build and test commands you actually ran, and the results. Identify any live macOS permission, keyboard, or focus check that still needs a person to perform it.</pre>
-      <a href="#catalog">Back to catalog ↑</a>
+      </div>
+      <div class="reader-actions">
+        <span class="copy-status" role="status"></span>
+        <button type="button" class="copy-prompt" hidden>Copy build prompt</button>
+      </div>
     </section>
   </main>
   <footer>&copy; 2026 Infinite Jawbreaker LLC</footer>
   <script>
-    const copyButton = document.querySelector('.copy-prompt');
+    const reader = document.getElementById('prompt-reader');
+    const readLink = document.querySelector('.read-prompt');
     const promptText = document.getElementById('build-prompt');
-    const status = document.querySelector('.copy-status');
-    if (navigator.clipboard) {
-      copyButton.hidden = false;
-      copyButton.addEventListener('click', async () => {
-        try {
-          await navigator.clipboard.writeText(promptText.textContent);
-          status.textContent = 'Copied!';
-        } catch {
-          location.hash = 'prompt-reader';
-          const range = document.createRange();
-          range.selectNodeContents(promptText);
-          const selection = window.getSelection();
-          selection.removeAllRanges();
-          selection.addRange(range);
-          status.textContent = 'Prompt selected. Use Copy to save it.';
-        }
+    let dialog;
+    let returnFocus = readLink;
+
+    function showReader() {
+      if (!dialog || dialog.open) return;
+      reader.querySelector('.copy-status').textContent = '';
+      dialog.showModal();
+      reader.querySelector('.reader-body').scrollTop = 0;
+      document.getElementById('prompt-title').focus({preventScroll: true});
+    }
+
+    function syncReader() {
+      if (location.hash === '#prompt-reader') {
+        showReader();
+      } else if (dialog.open) {
+        dialog.close();
+        returnFocus.focus({preventScroll: true});
+      }
+    }
+
+    function openReader(trigger) {
+      returnFocus = trigger;
+      if (!dialog) {
+        location.hash = 'prompt-reader';
+        return;
+      }
+      if (location.hash !== '#prompt-reader') {
+        history.pushState({promptReader: true}, '', '#prompt-reader');
+      }
+      showReader();
+    }
+
+    function dismissReader() {
+      if (history.state?.promptReader) {
+        history.back();
+      } else {
+        history.replaceState(history.state, '', location.pathname + location.search);
+        syncReader();
+      }
+    }
+
+    // Keep the existing fragment link readable without JavaScript or dialog support.
+    if (typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal) {
+      dialog = document.createElement('dialog');
+      dialog.className = 'prompt-window';
+      dialog.id = 'prompt-dialog';
+      dialog.setAttribute('aria-labelledby', 'prompt-title');
+      reader.before(dialog);
+      dialog.append(reader);
+      readLink.setAttribute('aria-haspopup', 'dialog');
+      readLink.setAttribute('aria-controls', dialog.id);
+
+      readLink.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        openReader(readLink);
       });
+      reader.querySelector('.reader-close').addEventListener('click', event => {
+        event.preventDefault();
+        dismissReader();
+      });
+      dialog.addEventListener('cancel', event => {
+        event.preventDefault();
+        dismissReader();
+      });
+      let pressedBackdrop = false;
+      dialog.addEventListener('pointerdown', event => { pressedBackdrop = event.target === dialog; });
+      dialog.addEventListener('click', event => {
+        if (pressedBackdrop && event.target === dialog) dismissReader();
+        pressedBackdrop = false;
+      });
+      window.addEventListener('popstate', syncReader);
+      window.addEventListener('hashchange', syncReader);
+      syncReader();
+    }
+
+    if (navigator.clipboard) {
+      for (const button of document.querySelectorAll('.copy-prompt')) {
+        button.hidden = false;
+        button.addEventListener('click', async () => {
+          const status = button.parentElement.querySelector('.copy-status');
+          try {
+            await navigator.clipboard.writeText(promptText.textContent);
+            status.textContent = 'Copied!';
+          } catch {
+            if (!dialog?.open) openReader(button);
+            const range = document.createRange();
+            range.selectNodeContents(promptText);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            reader.querySelector('.copy-status').textContent = 'Prompt selected. Use Copy to save it.';
+          }
+        });
+      }
     }
   </script>
 </body>

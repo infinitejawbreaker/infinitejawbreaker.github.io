@@ -178,11 +178,60 @@ footer {
 .copy-prompt { font: inherit; font-size: 1.05rem; color: #eee; padding: 0.4rem 0.85rem; border: 1px solid #666; border-radius: 6px; background: #191919; cursor: pointer; }
 .copy-prompt:hover, .copy-prompt:focus-visible { border-color: #87dffa; }
 .read-prompt { display: block; width: fit-content; margin-top: 0.45rem; color: #bbb; text-underline-offset: 0.19em; }
-.prompt-reader { display: none; width: 100%; max-width: 72ch; margin: 2.5rem auto 0; scroll-margin-top: 1.5rem; }
-.prompt-reader:target { display: block; }
-.prompt-reader h2 { font-size: 1.8rem; font-weight: 600; }
-.prompt-reader pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 1.15rem; line-height: 1.5; margin: 1rem 0; }
-.prompt-reader a { color: #87dffa; text-underline-offset: 0.19em; }
+.prompt-reader { display: none; }
+.prompt-reader:target, .prompt-window[open] .prompt-reader { display: flex; flex-direction: column; }
+.prompt-reader:target { margin-block: 1.5rem; }
+.prompt-window {
+  color-scheme: dark;
+  width: min(48rem, calc(100% - 1.5rem));
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  margin: auto;
+  border: 1px solid #50504e;
+  border-radius: 12px;
+  background: #1a1a19;
+  color: #f4efe5;
+  box-shadow: 0 20px 80px #0009;
+  overflow: hidden;
+}
+.prompt-window::backdrop { background: rgb(0 0 0 / 68%); }
+html:has(.prompt-window[open]) { overflow: hidden; }
+.prompt-window .prompt-reader { margin: 0; max-height: min(85vh, 48rem); max-height: min(85dvh, 48rem); }
+.reader-bar, .reader-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.6rem 1rem;
+  flex: none;
+  background: #242423;
+}
+.reader-bar { border-bottom: 1px solid #41413f; }
+.reader-bar h2 { font-size: 1.35rem; font-weight: 600; line-height: 1.15; }
+.reader-bar img { flex: none; }
+.reader-close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  color: #e5e2db;
+  font: 1.6rem/1 system-ui, sans-serif;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.reader-close:hover { background: #383836; }
+.reader-body { min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 1.5rem clamp(1.15rem, 4vw, 2.75rem); }
+.reader-body pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 1.17rem; line-height: 1.55; }
+.reader-actions { justify-content: flex-end; border-top: 1px solid #41413f; }
+.reader-actions .copy-status { margin: 0; }
+.reader-actions .copy-prompt { flex: none; min-height: 40px; }
+.prompt-reader :focus-visible { outline: 2px solid #87dffa; outline-offset: -2px; }
+@media (max-width: 600px) {
+  .prompt-window .prompt-reader { max-height: 92vh; max-height: 92dvh; }
+  .reader-bar, .reader-actions { padding: 0.35rem 0.65rem; }
+}
 .copy-status { color: #87dffa; }
 .copy-status:not(:empty) { display: block; margin-top: 0.45rem; }
 .catalog-download a { display: inline-block; color: #87dffa; font-size: 1.15rem; text-underline-offset: 0.19em; }
