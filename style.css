@@ -134,7 +134,12 @@
   letter-spacing: .1em;
 }
 .journal main .feature h2 { font-size: clamp(2.5rem, 6vw, 5.5rem); line-height: 1; }
-.feature img { width: 100%; height: auto; }
+.feature img {
+  width: 100%;
+  max-width: clamp(21rem, 30vw, 25rem);
+  height: auto;
+  justify-self: center;
+}
 .feature p { max-width: 52ch; margin-block: 1rem; font-size: clamp(1rem, 1.4vw, 1.125rem); line-height: 1.75rem; }
 .feature .read { display: block; font-size: .9375rem; line-height: 1.5rem; }
 .directory {
@@ -164,7 +169,7 @@
   .masthead nav { justify-content: space-evenly; gap: .5rem; }
   .feature { grid-template-columns: 1fr; gap: 1.3rem; }
   .journal main .feature h2 { font-size: clamp(2.2rem, 10.8vw, 4rem); }
-  .feature img { max-width: 28rem; justify-self: center; }
+  .feature img { max-width: 25rem; }
   .kicker { font-size: .7rem; }
   .feature p { margin-block: .75rem; line-height: 1.5rem; }
 }
