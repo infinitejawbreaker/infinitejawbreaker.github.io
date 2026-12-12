@@ -1,40 +1,60 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Infinite Jawbreaker LLC</title>
+  <meta name="description" content="Apps, games and research from Infinite Jawbreaker LLC.">
+  <link rel="icon" href="ij.svg">
+  <link rel="apple-touch-icon" href="ij-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
 </head>
-<body>
-  <nav>
-    <a href="index.html" class="active">Home</a>
-    <a href="misc.html">Misc</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<body class="journal front-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <h1 class="wordmark">
+      <img src="ij.svg" width="155" height="100" alt="">
+      <span>Infinite <em>Jawbreaker</em></span>
+    </h1>
+    <nav aria-label="Main">
+      <a href="./" class="active" aria-current="page">Home</a>
+      <a href="blog/">Blog</a>
+      <a href="./misc.html">Misc</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="lead" aria-labelledby="latest-heading">
+      <a href="blog/model-or-team/" class="feature">
+        <div>
+          <div class="kicker folio">Latest post</div>
+          <h2 id="latest-heading">What Matters More —<br> the <em>Model</em> or the <em>Team?</em></h2>
+          <p>Benchmarking local AI coding performance across models and agent configurations.</p>
+          <span class="read">Read the study <span aria-hidden="true">→</span></span>
+        </div>
+        <img src="blog/model-or-team/workflows.svg?v=2" width="400" height="300" alt="Passes out of 20 for solo, solo with revisions, and sequential team, respectively. Qwen3.8 Flash Next oQ4e scored 19, 20, 20. Qwen4 oQ4e scored 7, 17, 19. Qwen4 oQ8 scored 10, 16, 18.">
+      </a>
+    </section>
 
-  <main>
-    <div class="hero">
-      <img src="logo.svg" alt="Infinite Jawbreaker" class="logo">
-    </div>
-    <section class="apps" aria-labelledby="apps-heading">
-      <h2 id="apps-heading" class="apps-heading">Apps</h2>
-      <div class="app-grid">
-        <a class="app-card" href="https://otterride.com">
-          <img src="otterride/otter-head-icon.png" alt="" class="app-icon">
-          <span class="app-name">Otter Ride</span>
-          <span class="app-desc">Live Universal Orlando wait times.</span>
+    <section class="directory" aria-labelledby="apps-heading">
+      <h2 class="folio" id="apps-heading">Apps</h2>
+      <div class="products">
+        <a href="https://otterride.com">
+          <img src="otterride/otter-head-icon.png" width="112" height="112" alt="">
+          <div>
+            <h3>OtterRide <span aria-hidden="true">↗</span></h3>
+            <p>Live Universal Orlando wait times.</p>
+          </div>
         </a>
-        <a class="app-card" href="https://quixotequest.com">
-          <img src="quixotequest/icon.png" alt="" class="app-icon">
-          <span class="app-name">Quixote Quest</span>
-          <span class="app-desc">A noble quest of questionable sanity.</span>
+        <a href="https://quixotequest.com">
+          <img src="quixotequest/icon.png" width="112" height="112" alt="">
+          <div>
+            <h3>Quixote Quest <span aria-hidden="true">↗</span></h3>
+            <p>A noble quest of questionable sanity.</p>
+          </div>
         </a>
       </div>
     </section>
