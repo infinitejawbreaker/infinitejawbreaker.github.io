@@ -134,7 +134,7 @@
   letter-spacing: .1em;
 }
 .journal main .feature h2 { font-size: clamp(2.5rem, 4.95vw, 4.4rem); line-height: 1; }
-.journal main :is(.feature h2, .preview h2, .post h1) em { display: inline-block; max-width: 100%; }
+.journal main :is(.feature h2, .preview h2, .post h1) :is(em, .phrase) { display: inline-block; max-width: 100%; }
 .feature img {
   width: 100%;
   max-width: clamp(21rem, 30vw, 25rem);
