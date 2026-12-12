@@ -1,20 +1,22 @@
 .posts { list-style: none; margin-top: 2.5rem; }
 .posts li { border-top: 1px solid var(--ink); }
 .journal main:has(> .posts) { padding-bottom: 0; }
-.journal main .entry {
+.preview {
+  position: relative;
   display: grid;
-  grid-template-columns: 1fr 3.5fr 2.2fr;
-  gap: 3%;
-  align-items: start;
-  color: inherit;
-  text-decoration: none;
+  grid-template-columns: 1.5fr minmax(19rem, 1fr);
+  gap: 4%;
+  align-items: center;
   padding-block: clamp(1.5rem,4vw,3rem);
 }
-.entry .folio { padding-top: .45rem; }
-.entry .folio span { display: block; color: var(--rust); margin-top: .55rem; }
-.journal main .entry h2 { font-size: clamp(2.7rem, 5vw, 4.6rem); }
-.entry p { max-width: 48ch; margin: 1.35rem 0; }
-.entry img { width: 100%; height: auto; align-self: center; }
+.journal main .preview h2 { font-size: clamp(2.7rem, 5vw, 4.6rem); }
+.preview p { max-width: 48ch; margin: 1.35rem 0; }
+.preview img { width: 100%; max-width: clamp(21rem, 28vw, 23rem); height: auto; justify-self: center; }
+.preview .links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .65rem 1.5rem; }
+.preview .entry { text-decoration: none; }
+/* Keep the whole preview clickable while giving the download its own target. */
+.preview .entry::after { content: ""; position: absolute; inset: 0; }
+.preview a[download] { position: relative; font-size: .92rem; font-weight: 600; }
 .post section { margin-top: clamp(2.5rem, 5vw, 4.75rem); scroll-margin-top: 1.5rem; }
 .post h2 { margin-bottom: .4em; }
 .post p + p { margin-top: 1em; }
@@ -24,14 +26,11 @@
 .post .byline .folio { margin-right:auto; }
 .post .byline a { font-size: .92rem; font-weight: 600; }
 .post .end { margin-top: 3rem; padding-top:1rem; border-top:1px solid; display:flex; justify-content:space-between; gap:1em; }
-@media (max-width: 56rem) {
-  .journal main .entry { grid-template-columns: 1.6fr 1fr; gap: 1.25rem; }
-  .entry .folio { grid-column: 1/-1; display:flex; gap:1.2rem; }
-  .entry .folio span { margin:0; }
+@media (max-width: 46rem) {
+  .preview { grid-template-columns: 1fr; gap: 1.25rem; }
+  .preview img { max-width: 25rem; }
 }
 @media (max-width: 40rem) {
-  .journal main .entry { grid-template-columns: 1fr; }
-  .entry img { grid-row: 2; max-width: 28rem; justify-self: center; }
   .posts { margin-top:1.25rem; }
   .post .byline .folio { width:100%; }
 }
