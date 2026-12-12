@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body class="journal front-page">
   <a class="skip" href="#main">Skip to content</a>
@@ -28,15 +28,18 @@
   </header>
   <main id="main">
     <section class="lead" aria-labelledby="latest-heading">
-      <a href="blog/model-or-team/" class="feature">
+      <div class="feature">
         <div>
           <div class="kicker folio">Latest post</div>
-          <h2 id="latest-heading">What Matters More,<br> the <em>Model</em> or the <em>Team?</em></h2>
-          <p>Benchmarking local AI coding performance across models, solo agents and agent teams.</p>
-          <span class="read">Read the study <span aria-hidden="true">→</span></span>
+          <h2 id="latest-heading">How Does <em>Agent Configuration</em> Affect Local LLM Coding Performance?</h2>
+          <p>Benchmarking accuracy, execution time and token consumption across local language models and agent configurations.</p>
+          <div class="links">
+            <a class="entry" href="blog/model-or-team/" aria-describedby="latest-heading"><span class="read">Read the study <span aria-hidden="true">→</span></span></a>
+            <a href="blog/model-or-team/report.pdf" download aria-describedby="latest-heading">Download PDF</a>
+          </div>
         </div>
         <img src="blog/model-or-team/workflows.svg?v=2" width="400" height="300" alt="Passes out of 20 for solo, solo with revisions, and sequential team, respectively. Qwen3.8 Flash Next oQ4e scored 19, 20, 20. Qwen4 oQ4e scored 7, 17, 19. Qwen4 oQ8 scored 10, 16, 18.">
-      </a>
+      </div>
     </section>
 
     <section class="directory" aria-labelledby="apps-heading">

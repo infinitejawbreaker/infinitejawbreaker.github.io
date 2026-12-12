@@ -37,6 +37,7 @@
   align-items:center; border-top:1px solid var(--rule); font-size:.91rem; padding-block:.35rem;
 }
 .ticks + .series-row { margin-top:.5rem; }
+.series-row small { display:block; margin-top:.15rem; }
 .fraction,.median { text-align:right; font-size:.83rem; }
 .fraction { padding-right:.85rem; }
 .median { padding-left:.6rem; }

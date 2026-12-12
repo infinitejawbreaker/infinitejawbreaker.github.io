@@ -90,8 +90,8 @@
 .folio { font: .76rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .07em; }
 .read { color: var(--blue); font-weight: 600; }
 .read span { display: inline-block; transition: transform .16s ease; }
-:is(.feature,.entry):is(:hover,:focus-visible) .read { color: var(--rust); text-decoration: underline; }
-:is(.feature,.entry):is(:hover,:focus-visible) .read span { transform: translateX(.3em); }
+.entry:is(:hover,:focus-visible) .read { color: var(--rust); text-decoration: underline; }
+.entry:is(:hover,:focus-visible) .read span { transform: translateX(.3em); }
 @media (max-width: 40rem) {
   .imprint { flex-wrap:wrap; }
   .imprint .folio { font-size:.66rem; letter-spacing:.025em; }
@@ -126,14 +126,15 @@
   text-decoration: none;
 }
 .lead { padding-block: var(--section-pad); }
-.feature { grid-template-columns: 1.5fr minmax(19rem, 1fr); gap: 4%; }
+.feature { position: relative; grid-template-columns: 1.5fr minmax(19rem, 1fr); gap: 4%; }
 .kicker { margin-bottom: .75rem; }
 .kicker, .journal main .directory h2 {
   font: 600 .75rem/1.25rem var(--sans);
   color: var(--rust);
   letter-spacing: .1em;
 }
-.journal main .feature h2 { font-size: clamp(2.5rem, 6vw, 5.5rem); line-height: 1; }
+.journal main .feature h2 { font-size: clamp(2.5rem, 4.95vw, 4.4rem); line-height: 1; }
+.journal main :is(.feature h2, .preview h2, .post h1) em { display: inline-block; max-width: 100%; }
 .feature img {
   width: 100%;
   max-width: clamp(21rem, 30vw, 25rem);
@@ -141,7 +142,17 @@
   justify-self: center;
 }
 .feature p { max-width: 52ch; margin-block: 1rem; font-size: clamp(1rem, 1.4vw, 1.125rem); line-height: 1.75rem; }
-.feature .read { display: block; font-size: .9375rem; line-height: 1.5rem; }
+.feature .links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .65rem 1.5rem;
+  font-size: .9375rem;
+  line-height: 1.5rem;
+}
+.feature .entry { text-decoration: none; }
+.feature .entry::after { content: ""; position: absolute; inset: 0; }
+.feature a[download] { position: relative; font-size: .92rem; font-weight: 600; }
 .directory {
   border-top: 1px solid var(--ink);
   padding-block: 1.25rem var(--section-pad);
