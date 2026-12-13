@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body class="journal">
   <a class="skip" href="#main">Skip to content</a>
@@ -47,7 +47,12 @@
           </td>
           <th scope="row" class="catalog-app">
             <span class="catalog-name">Terminal Tint</span>
-            <span class="catalog-description">Give each Terminal project a color. Press ⌘N to open its next window one shade over.</span>
+            <div class="catalog-description">
+              <p>Give each Terminal window a color.</p>
+              <p>Press <kbd role="img" aria-label="Command N"><kbd>⌘</kbd><kbd>N</kbd></kbd> to open a new window in the same color family, one&nbsp;shade&nbsp;over.</p>
+              <p>Press <kbd role="img" aria-label="Control Command C"><kbd>⌃</kbd><kbd>⌘</kbd><kbd>C</kbd></kbd> to switch color families.</p>
+              <p>Press <kbd role="img" aria-label="Control Command S"><kbd>⌃</kbd><kbd>⌘</kbd><kbd>S</kbd></kbd> to change shades within the current family.</p>
+            </div>
           </th>
           <td class="catalog-build">
             <button type="button" class="copy-prompt" hidden>Copy build prompt</button>

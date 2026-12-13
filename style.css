@@ -216,7 +216,25 @@
 .catalog-icon img { width:4.5rem; height:auto; }
 .catalog-app { width:42%; font-weight:400; }
 .catalog-name { display:block; font:400 2.55rem/1.05 var(--display); letter-spacing:-.02em; }
-.catalog-description { display:block; max-width:40ch; margin-top:.45rem; color:var(--muted); }
+.catalog-description { margin-top:.45rem; color:var(--muted); }
+.catalog-description p + p { margin-top:.6rem; }
+.catalog-description p > kbd {
+  display:inline-flex;
+  gap:.18rem;
+  vertical-align:middle;
+  color:var(--ink);
+}
+.catalog-description kbd kbd {
+  display:grid;
+  place-items:center;
+  width:1.5rem;
+  height:1.45rem;
+  font:500 .86rem/1 -apple-system, var(--sans);
+  background:#fffefb;
+  border:1px solid var(--rule);
+  border-bottom-width:2px;
+  border-radius:.3rem;
+}
 .catalog-build { width:25%; }
 .copy-prompt {
   font:600 .94rem/1.4 Inter,sans-serif; color:var(--paper); background:var(--blue);
