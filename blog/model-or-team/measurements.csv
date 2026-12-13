@@ -256,3 +256,4 @@ bolt,single,5,abc391_e,ok,349.9,1,694,16495,6123.3,overnight,128000,14400,0.8.6r
 bolt,single,5,abc395_e,ok,3379.4,1,1009,128000,6123.3,overnight,128000,14400,0.8.6rc1,attempt
 bolt,single,5,abc396_e,ok,2742.3,1,860,128000,6123.3,overnight,128000,14400,0.8.6rc1,attempt
 bolt,single,5,arc196_a,empty,3515.5,1,465,128000,6123.3,overnight,128000,14400,0.8.6rc1,attempt
+bolt,team,5,abc391_e,ok,924.4,5,7500,41652,,overnight,128000,14400,0.8.6rc1,attempt
