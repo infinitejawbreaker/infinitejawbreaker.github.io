@@ -260,3 +260,17 @@ bolt,team,5,abc391_e,ok,924.4,5,7500,41652,5187.5,overnight,128000,14400,0.8.6rc
 bolt,team,5,abc395_e,ok,4382.6,5,130355,158580,5187.5,overnight,128000,14400,0.8.6rc1,attempt
 bolt,team,5,abc396_e,ok,1716.1,5,8295,75060,5187.5,overnight,128000,14400,0.8.6rc1,attempt
 bolt,team,5,arc196_a,ok,2544.5,5,6275,93555,5187.5,overnight,128000,14400,0.8.6rc1,attempt
+swift4,single,1,abc391_e,ok,1688.6,1,717,54899,2285.5,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,single,1,abc395_e,ok,368.0,1,1023,12210,2285.5,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,single,1,arc196_a,wrong_answer,1742.9,1,487,56306,2285.5,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,single,1,abc396_e,ok,594.2,1,897,20215,2285.5,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,team,1,abc391_e,ok,1234.8,7,12824,41034,5562.7,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,team,1,abc395_e,ok,860.8,5,11362,28247,5562.7,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,team,1,arc196_a,wrong_answer,4700.3,8,14367,202715,5562.7,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,team,1,abc396_e,ok,820.7,5,10840,26866,5562.7,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift8,single,1,abc391_e,ok,126.9,1,717,4020,537.8,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift8,single,1,abc395_e,ok,75.5,1,1023,2402,537.8,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift8,single,1,arc196_a,wrong_answer,245.5,1,487,7783,537.8,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift8,single,1,abc396_e,ok,409.0,1,897,13717,537.8,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift8,team,1,abc391_e,ok,899.4,7,14976,27536,,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift8,team,1,arc196_a,wrong_answer,479.0,5,7131,14902,,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
