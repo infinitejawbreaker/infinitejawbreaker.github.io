@@ -244,4 +244,5 @@ bolt,single,4,abc391_e,ok,528.3,1,694,24678,3949.5,overnight,128000,14400,0.8.6r
 bolt,single,4,abc395_e,ok,321.1,1,1009,15200,3949.5,overnight,128000,14400,0.8.6rc1,attempt
 bolt,single,4,abc396_e,runtime_error,3419.6,1,860,128000,3949.5,overnight,128000,14400,0.8.6rc1,attempt
 bolt,single,4,arc196_a,empty,3409.5,1,465,128000,3949.5,overnight,128000,14400,0.8.6rc1,attempt
+bolt,team,4,abc391_e,ok,1068.9,5,7450,49170,,overnight,128000,14400,0.8.6rc1,attempt
 bolt,team,4,abc395_e,ok,1040.0,5,9308,47944,,overnight,128000,14400,0.8.6rc1,attempt
