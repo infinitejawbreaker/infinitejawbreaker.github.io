@@ -296,5 +296,6 @@ swiftflash,team,1,abc391_e,ok,993.9,5,8315,25473,2492.0,workflow-swift15-flash-2
 swiftflash,team,1,abc395_e,ok,529.8,5,9232,13573,2492.0,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,team,1,arc196_a,ok,1960.7,5,8523,58033,2492.0,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,team,1,abc396_e,ok,712.5,5,8941,16171,2492.0,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,single,2,abc391_e,ok,1181.7,1,741,30004,,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,2,abc395_e,ok,211.6,1,1047,6114,,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,2,arc196_a,ok,846.0,1,511,21611,,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
