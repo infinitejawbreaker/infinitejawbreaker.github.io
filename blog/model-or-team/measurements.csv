@@ -288,5 +288,7 @@ swiftflash,single,1,abc391_e,wrong_answer,564.8,1,741,28305,754.0,workflow-swift
 swiftflash,single,1,abc395_e,ok,108.5,1,1047,5400,754.0,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,1,arc196_a,ok,536.5,1,511,26247,754.0,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,1,abc396_e,ok,187.3,1,921,11883,754.0,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
-swiftflash,revise,1,abc391_e,ok,494.9,2,2172,24156,,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
-swiftflash,revise,1,abc395_e,ok,243.2,2,2891,12119,,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,revise,1,abc391_e,ok,494.9,2,2172,24156,963.6,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,revise,1,abc395_e,ok,243.2,2,2891,12119,963.6,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,revise,1,arc196_a,ok,718.9,2,1876,40159,963.6,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,revise,1,abc396_e,ok,236.5,2,2569,11444,963.6,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
