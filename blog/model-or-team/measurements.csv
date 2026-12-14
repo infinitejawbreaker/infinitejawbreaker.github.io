@@ -312,3 +312,5 @@ swiftflash,single,3,abc391_e,ok,359.9,1,741,18118,724.6,workflow-swift15-ssd-202
 swiftflash,single,3,abc395_e,ok,74.5,1,1047,3636,724.6,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,3,arc196_a,ok,648.1,1,511,35241,724.6,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,3,abc396_e,ok,168.0,1,921,8327,724.6,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,revise,3,abc391_e,ok,340.7,2,2271,16742,,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,revise,3,abc395_e,ok,184.6,2,2685,8905,,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
