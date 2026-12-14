@@ -288,7 +288,9 @@ swiftflash,single,1,abc391_e,wrong_answer,638.5,1,741,17548,1354.4,workflow-swif
 swiftflash,single,1,abc395_e,ok,325.9,1,1047,9211,1354.4,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,1,arc196_a,ok,1026.7,1,511,28907,1354.4,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,1,abc396_e,ok,442.7,1,921,12019,1354.4,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,revise,1,abc391_e,ok,1332.7,2,2351,31498,,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,revise,1,abc395_e,ok,212.2,2,2638,6018,,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,revise,1,abc396_e,ok,251.9,2,2365,5204,,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,team,1,abc391_e,ok,993.9,5,8315,25473,2492.0,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,team,1,abc395_e,ok,529.8,5,9232,13573,2492.0,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,team,1,arc196_a,ok,1960.7,5,8523,58033,2492.0,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
