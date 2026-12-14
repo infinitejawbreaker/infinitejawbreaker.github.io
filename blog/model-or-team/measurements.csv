@@ -264,9 +264,10 @@ swift4,single,1,abc391_e,ok,1688.6,1,717,54899,2285.5,swift-screen-20261213,1280
 swift4,single,1,abc395_e,ok,368.0,1,1023,12210,2285.5,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
 swift4,single,1,arc196_a,wrong_answer,1742.9,1,487,56306,2285.5,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
 swift4,single,1,abc396_e,ok,594.2,1,897,20215,2285.5,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
-swift4,revise,1,abc391_e,ok,1089.8,2,2210,36586,,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
-swift4,revise,1,abc395_e,ok,816.2,2,2623,27356,,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
-swift4,revise,1,abc396_e,ok,2956.3,6,10822,96618,,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,revise,1,abc391_e,ok,1089.8,2,2210,36586,15217.1,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,revise,1,abc395_e,ok,816.2,2,2623,27356,15217.1,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,revise,1,arc196_a,timeout,14400,6,4812,605330,15217.1,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
+swift4,revise,1,abc396_e,ok,2956.3,6,10822,96618,15217.1,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
 swift4,team,1,abc391_e,ok,1234.8,7,12824,41034,5562.7,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
 swift4,team,1,abc395_e,ok,860.8,5,11362,28247,5562.7,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
 swift4,team,1,arc196_a,wrong_answer,4700.3,8,14367,202715,5562.7,swift-screen-20261213,128000,14400,0.8.6rc2,attempt
