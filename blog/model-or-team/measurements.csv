@@ -300,3 +300,4 @@ swiftflash,single,2,abc391_e,ok,267.8,1,741,13312,843.1,workflow-swift15-ssd-202
 swiftflash,single,2,abc395_e,ok,258.0,1,1047,13069,843.1,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,2,arc196_a,ok,583.2,1,511,33388,843.1,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,single,2,abc396_e,ok,307.4,1,921,15418,843.1,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,revise,2,abc395_e,ok,275.0,2,3007,13729,,workflow-swift15-ssd-20261213,128000,14400,0.8.6rc2,attempt
