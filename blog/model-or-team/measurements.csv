@@ -290,3 +290,4 @@ swiftflash,single,1,arc196_a,ok,1026.7,1,511,28907,1354.4,workflow-swift15-flash
 swiftflash,single,1,abc396_e,ok,442.7,1,921,12019,1354.4,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,team,1,abc391_e,ok,993.9,5,8315,25473,,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
 swiftflash,team,1,abc395_e,ok,529.8,5,9232,13573,,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
+swiftflash,team,1,abc396_e,ok,712.5,5,8941,16171,,workflow-swift15-flash-20261213,128000,14400,0.8.6rc2,attempt
