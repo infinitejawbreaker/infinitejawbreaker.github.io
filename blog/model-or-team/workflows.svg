@@ -1,29 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="#201e2a">
-  <title>Qwen coding results by workflow</title>
-  <desc>Each block shows four problems from top to bottom, with five attempts per problem. Filled circles indicate passes and open circles indicate failures.</desc>
+  <title>Flash Next results by workflow on oMLX 0.8.6rc2</title>
+  <desc>Each block shows four problems from top to bottom, with five attempts per problem. Filled circles indicate passes and open circles indicate failures. Times are median durations for all four problems.</desc>
   <defs>
     <circle id="pass" r="4.4" fill="#323e97"/>
     <circle id="fail" r="3.6" fill="none" stroke="#b73519" stroke-width="1.7"/>
-    <g id="r11111"><use href="#pass" x="0"/><use href="#pass" x="12"/><use href="#pass" x="24"/><use href="#pass" x="36"/><use href="#pass" x="48"/></g>
-    <g id="r11011"><use href="#pass" x="0"/><use href="#pass" x="12"/><use href="#fail" x="24"/><use href="#pass" x="36"/><use href="#pass" x="48"/></g>
-    <g id="r10111"><use href="#pass" x="0"/><use href="#fail" x="12"/><use href="#pass" x="24"/><use href="#pass" x="36"/><use href="#pass" x="48"/></g>
-    <g id="r01011"><use href="#fail" x="0"/><use href="#pass" x="12"/><use href="#fail" x="24"/><use href="#pass" x="36"/><use href="#pass" x="48"/></g>
-    <g id="r00000"><use href="#fail" x="0"/><use href="#fail" x="12"/><use href="#fail" x="24"/><use href="#fail" x="36"/><use href="#fail" x="48"/></g>
-    <g id="r01010"><use href="#fail" x="0"/><use href="#pass" x="12"/><use href="#fail" x="24"/><use href="#pass" x="36"/><use href="#fail" x="48"/></g>
-    <g id="r11110"><use href="#pass" x="0"/><use href="#pass" x="12"/><use href="#pass" x="24"/><use href="#pass" x="36"/><use href="#fail" x="48"/></g>
-    <g id="r10101"><use href="#pass" x="0"/><use href="#fail" x="12"/><use href="#pass" x="24"/><use href="#fail" x="36"/><use href="#pass" x="48"/></g>
-    <g id="r01110"><use href="#fail" x="0"/><use href="#pass" x="12"/><use href="#pass" x="24"/><use href="#pass" x="36"/><use href="#fail" x="48"/></g>
-    <g id="r10011"><use href="#pass" x="0"/><use href="#fail" x="12"/><use href="#fail" x="24"/><use href="#pass" x="36"/><use href="#pass" x="48"/></g>
+    <g id="r11111"><use href="#pass"/><use href="#pass" x="12"/><use href="#pass" x="24"/><use href="#pass" x="36"/><use href="#pass" x="48"/></g>
+    <g id="r01111"><use href="#fail"/><use href="#pass" x="12"/><use href="#pass" x="24"/><use href="#pass" x="36"/><use href="#pass" x="48"/></g>
   </defs>
   <style>
     text { font: 600 14px Arial, sans-serif; }
-    .model { font: bold 20px Georgia, serif; letter-spacing: -.6px; }
-    .variant { font: 14px Arial, sans-serif; }
-    .score { font: 13px Menlo, monospace; text-anchor: middle; }
+    .model { font: bold 20px Georgia, serif; letter-spacing: -.5px; }
+    .label { font: 14px Arial, sans-serif; }
+    .score { font: 14px Menlo, monospace; text-anchor: middle; }
+    .time { font: bold 16px Menlo, monospace; text-anchor: middle; }
   </style>
   <rect width="400" height="300" fill="#f4f1e6"/>
   <path d="M16 40H384" stroke="#201e2a"/>
-  <path d="M16 124H384 M16 208H384" stroke="#cdc9bc"/>
+  <path d="M16 168H384" stroke="#cdc9bc"/>
   <use href="#pass" x="21" y="22"/>
   <text x="31" y="27">Pass</text>
   <use href="#fail" x="78" y="22"/>
@@ -33,81 +26,65 @@
     <text x="254" y="27">Revisions</text>
     <text x="344" y="27">Team</text>
   </g>
-  <!-- Rows in each block follow abc391_e, abc395_e, arc196_a, abc396_e. Columns follow runs 1–5. -->
-  <g id="flash">
-    <text x="16" y="62" class="model">Qwen3.8</text>
-    <text x="16" y="82" class="variant">Flash Next</text>
-    <text x="16" y="102" class="variant">oQ4e</text>
-    <g id="flash-single" transform="translate(140 55)">
-      <use href="#r11111" y="0"/>
+  <!-- Rows follow abc391_e, abc395_e, arc196_a, abc396_e. Columns follow runs 1 to 5. -->
+  <g id="swiftflash" transform="translate(0 61)">
+    <text x="16" y="7" class="model">Swift 1.5</text>
+    <text x="16" y="30" class="model">Flash Next</text>
+    <text x="16" y="65" class="label">Passed</text>
+    <text x="16" y="90" class="label">Median</text>
+    <g id="swiftflash-single" transform="translate(140 0)">
+      <use href="#r01111" y="0"/>
       <use href="#r11111" y="12"/>
       <use href="#r11111" y="24"/>
-      <use href="#r11011" y="36"/>
-      <text x="24" y="58" class="score">19/20</text>
+      <use href="#r11111" y="36"/>
+      <text x="24" y="65" class="score">19/20</text>
+      <text x="24" y="90" class="time">12:34</text>
     </g>
-    <g id="flash-revise" transform="translate(230 55)">
+    <g id="swiftflash-revise" transform="translate(230 0)">
       <use href="#r11111" y="0"/>
       <use href="#r11111" y="12"/>
       <use href="#r11111" y="24"/>
       <use href="#r11111" y="36"/>
-      <text x="24" y="58" class="score">20/20</text>
+      <text x="24" y="65" class="score">20/20</text>
+      <text x="24" y="90" class="time">16:04</text>
     </g>
-    <g id="flash-team" transform="translate(320 55)">
+    <g id="swiftflash-team" transform="translate(320 0)">
       <use href="#r11111" y="0"/>
       <use href="#r11111" y="12"/>
       <use href="#r11111" y="24"/>
       <use href="#r11111" y="36"/>
-      <text x="24" y="58" class="score">20/20</text>
+      <text x="24" y="65" class="score">20/20</text>
+      <text x="24" y="90" class="time">18:09</text>
     </g>
   </g>
-  <g id="q4">
-    <text x="16" y="156" class="model">Qwen4</text>
-    <text x="16" y="176" class="variant">oQ4e</text>
-    <g id="q4-single" transform="translate(140 139)">
-      <use href="#r10111" y="0"/>
-      <use href="#r01011" y="12"/>
-      <use href="#r00000" y="24"/>
-      <use href="#r00000" y="36"/>
-      <text x="24" y="58" class="score">7/20</text>
-    </g>
-    <g id="q4-revise" transform="translate(230 139)">
+  <g id="flash" transform="translate(0 189)">
+    <text x="16" y="7" class="model">Qwen3.8</text>
+    <text x="16" y="30" class="model">Flash Next</text>
+    <text x="16" y="65" class="label">Passed</text>
+    <text x="16" y="90" class="label">Median</text>
+    <g id="flash-single" transform="translate(140 0)">
       <use href="#r11111" y="0"/>
-      <use href="#r11111" y="12"/>
-      <use href="#r01010" y="24"/>
-      <use href="#r11111" y="36"/>
-      <text x="24" y="58" class="score">17/20</text>
-    </g>
-    <g id="q4-team" transform="translate(320 139)">
-      <use href="#r11110" y="0"/>
       <use href="#r11111" y="12"/>
       <use href="#r11111" y="24"/>
       <use href="#r11111" y="36"/>
-      <text x="24" y="58" class="score">19/20</text>
+      <text x="24" y="65" class="score">20/20</text>
+      <text x="24" y="90" class="time">36:34</text>
     </g>
-  </g>
-  <g id="q8">
-    <text x="16" y="240" class="model">Qwen4</text>
-    <text x="16" y="260" class="variant">oQ8</text>
-    <g id="q8-single" transform="translate(140 223)">
-      <use href="#r11011" y="0"/>
-      <use href="#r10101" y="12"/>
-      <use href="#r01011" y="24"/>
-      <use href="#r00000" y="36"/>
-      <text x="24" y="58" class="score">10/20</text>
-    </g>
-    <g id="q8-revise" transform="translate(230 223)">
-      <use href="#r01110" y="0"/>
-      <use href="#r11111" y="12"/>
-      <use href="#r10101" y="24"/>
-      <use href="#r11111" y="36"/>
-      <text x="24" y="58" class="score">16/20</text>
-    </g>
-    <g id="q8-team" transform="translate(320 223)">
+    <g id="flash-revise" transform="translate(230 0)">
       <use href="#r11111" y="0"/>
       <use href="#r11111" y="12"/>
-      <use href="#r10011" y="24"/>
+      <use href="#r11111" y="24"/>
       <use href="#r11111" y="36"/>
-      <text x="24" y="58" class="score">18/20</text>
+      <text x="24" y="65" class="score">20/20</text>
+      <text x="24" y="90" class="time">54:07</text>
+    </g>
+    <g id="flash-team" transform="translate(320 0)">
+      <use href="#r11111" y="0"/>
+      <use href="#r11111" y="12"/>
+      <use href="#r11111" y="24"/>
+      <use href="#r11111" y="36"/>
+      <text x="24" y="65" class="score">20/20</text>
+      <text x="24" y="90" class="time">25:12</text>
     </g>
   </g>
 </svg>
